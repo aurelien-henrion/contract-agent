@@ -1,0 +1,20 @@
+# Streamlit settings for `uv run streamlit run streamlit_app.py`
+# (read from the folder the command is run in, i.e. the project root).
+
+[server]
+headless = true  # do not try to open a browser (servers, containers)
+port = 8501
+# Only reachable from this computer. The container overrides it with
+# --server.address 0.0.0.0 (see docker/entrypoint.sh).
+address = "localhost"
+
+[browser]
+gatherUsageStats = false  # no telemetry sent to Streamlit
+
+[theme]
+base = "light"
+primaryColor = "#1F4E79"  # dark blue for buttons and links
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F4F7"
+textColor = "#1A1A1A"
+font = "sans serif"
