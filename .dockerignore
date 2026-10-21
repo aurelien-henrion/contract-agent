@@ -1,0 +1,40 @@
+# Files that are never sent to the image build (`docker build` or `az acr build`).
+# Two goals: never put a secret in the image, and keep the upload small.
+
+# Secrets: .env, .env.local, ... (the image gets its settings at runtime instead).
+.env
+.env.*
+**/.env
+**/.env.*
+.streamlit/secrets.toml
+
+# Version control and local tooling
+.git
+.gitignore
+.venv
+.ruff_cache
+.pytest_cache
+.mypy_cache
+.vscode
+.idea
+**/__pycache__
+**/*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Local data: raw CUAD download, local vector index, registry and usage log.
+# The image rebuilds its own index at build time from data/cuad_subset.
+data/raw
+data/chroma
+data/*.sqlite
+data/*.sqlite-journal
+data/usage.jsonl
+
+# Test and evaluation outputs
+.coverage
+htmlcov
+evaluation/results
+
+# Deployment scripts are run from your PC, they are not needed inside the image.
+deploy

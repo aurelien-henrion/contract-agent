@@ -1,0 +1,58 @@
+# Continuous integration and delivery.
+# 1. test: lint and tests on every push and pull request. The test suite needs no
+#    API key and no network (fake LLM, offline embeddings).
+# 2. image: on a push to main, and only if the tests passed, build the Docker image
+#    and publish it to the GitHub Container Registry (ghcr.io). Azure Container Apps
+#    then deploys that image (deploy/deploy_azure.ps1 -Image ...). The image holds
+#    no secret: API keys are given to the container at runtime.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.21"
+      - name: Install dependencies (exact versions from uv.lock)
+        run: uv sync --frozen
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+      - name: Tests
+        run: uv run pytest
+
+  image:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write # to push to ghcr.io with the workflow's own token
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build and push ghcr.io/<owner>/contract-agent
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          # Image names on ghcr.io must be lowercase. Tag "latest" and the commit SHA:
+          # deploy a SHA tag so that each deployment uses an exact, known version.
+          tags: |
+            ghcr.io/${{ github.repository_owner }}/contract-agent:latest
+            ghcr.io/${{ github.repository_owner }}/contract-agent:${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
