@@ -1,0 +1,40 @@
+[project]
+name = "contract-agent"
+version = "0.1.0"
+description = "LangGraph agent that analyses commercial contracts (CUAD) with semantic search, structured extraction, deterministic date logic and a human-in-the-loop gate before any write."
+requires-python = ">=3.13"
+license = "MIT"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain-anthropic>=1.7.6",
+    "langchain-core>=1.6.12",
+    "langchain-openai>=1.7.2",
+    "langgraph>=1.2.16",
+    "pydantic>=2.14.1",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.66.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.21,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# Line length is handled by `ruff format`; long string literals are fine.
+ignore = ["E501"]
