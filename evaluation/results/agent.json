@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "date": "2026-10-21",
+    "command": "uv run python evaluation/run_eval.py agent --yes",
+    "model": "azure_openai:gpt-5-mini",
+    "contracts": 60,
+    "as_of": "2026-10-20",
+    "planned_questions": 14,
+    "stopped_early": false,
+    "usage": {
+      "calls": 36,
+      "input_tokens": 88912,
+      "output_tokens": 14737,
+      "cost_usd": 0.0517
+    },
+    "prices_known": true
+  },
+  "summary": {
+    "overall": {
+      "questions": 14,
+      "answer_accuracy": 1.0,
+      "tools_accuracy": 1.0,
+      "both_correct": 1.0
+    },
+    "per_category": {
+      "clause_lookup": {
+        "questions": 5,
+        "answer_accuracy": 1.0,
+        "tools_accuracy": 1.0,
+        "both_correct": 1.0
+      },
+      "date": {
+        "questions": 2,
+        "answer_accuracy": 1.0,
+        "tools_accuracy": 1.0,
+        "both_correct": 1.0
+      },
+      "registry": {
+        "questions": 4,
+        "answer_accuracy": 1.0,
+        "tools_accuracy": 1.0,
+        "both_correct": 1.0
+      },
+      "yes_no": {
+        "questions": 3,
+        "answer_accuracy": 1.0,
+        "tools_accuracy": 1.0,
+        "both_correct": 1.0
+      }
+    },
+    "errors": 0,
+    "unexpected_write_requests": 0,
+    "avg_tool_calls": 2.29
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "category": "clause_lookup",
+      "question": "Which jurisdiction's law governs contract C001? Quote the governing law clause.",
+      "expected_any": [
+        "Kansas"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Contract C001 is governed by Kansas law. Quote (C001): \"25. APPLICABLE LAW\n\nThis Agreement shall be governed and construed according to the laws of the State of Kansas.\"",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q02",
+      "category": "clause_lookup",
+      "question": "Which jurisdiction's law governs contract C032? Quote the governing law clause.",
+      "expected_any": [
+        "Israel"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Governing law: the State of Israel.\n\nQuote (C032, search_clauses):\n\"22.4 Governing Law. The construction, interpretation and performance of this Agreement and all transactions under it shall be governed by the law of the State of Israel, without giving effect to choice of law rules, and both Parties consent to jurisdiction by the courts of the City of Haifa.\"",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q03",
+      "category": "clause_lookup",
+      "question": "Which jurisdiction's law governs contract C050? Quote the governing law clause.",
+      "expected_any": [
+        "British Columbia"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "The contract is governed by the law of British Columbia.\n\nQuote (C050): \"This Agreement  will be governed by the law of British  Columbia and the parties attorn to the  non-exclusive  jurisdiction of the courts of British Columbia for the resolution of all disputes arising in connection with this Agreement.\"",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q04",
+      "category": "clause_lookup",
+      "question": "How much notice must a party give to stop the automatic renewal of contract C009? Quote the clause.",
+      "expected_any": [
+        "12 months",
+        "twelve months",
+        "twelve (12) months"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Contract C009 — Clause 6.1: a party must give at least 12 months' notice. Quoted clause: \"This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years, and will automatically renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 months prior to the expiration of the then-current term, unless terminated as permitted under this Agreement.\"",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q05",
+      "category": "clause_lookup",
+      "question": "How long is each automatic renewal term of contract C019? Quote the clause.",
+      "expected_any": [
+        "two-year",
+        "two year",
+        "two years",
+        "2-year",
+        "2 years",
+        "two (2) years"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Each automatic renewal term is two years. \n\nQuote (C019): \"The Services Term of this Agreement shall be automatically renewed for successive two-year terms thereafter unless written notice is given by either party to the other, indicating that party's intention not to renew the Services Term of this Agreement, at least ninety (90) days prior to the end of the initial Services Term or any renewed Services Term.\"",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q06",
+      "category": "yes_no",
+      "question": "Does contract C029 grant an exclusive right? Start your answer with 'Answer: YES' or 'Answer: NO', then quote the clause that supports it.",
+      "expected_any": [
+        "Answer: YES"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Answer: YES\n\nContract C029: \"Developer hereby grants to Distributor an exclusive, non-transferable fight and license to market and distribute the Products in the Territory.\" (Clause 1.1, \"Exclusive Distribution License\")",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q07",
+      "category": "yes_no",
+      "question": "Can a party terminate contract C045 for convenience, that is without cause? Start your answer with 'Answer: YES' or 'Answer: NO', then quote the clause that supports it.",
+      "expected_any": [
+        "Answer: YES"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Answer: YES\n\n\"C045: 'This Agreement may be terminated without the payment of any penalty by either party upon sixty (60) days' written notice to the other party.'\"",
+      "tools_called": [
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q08",
+      "category": "yes_no",
+      "question": "Does contract C021 contain a non-compete clause? Start your answer with 'Answer: YES' or 'Answer: NO', then quote the relevant passage if there is one.",
+      "expected_any": [
+        "Answer: NO"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "search_clauses"
+      ],
+      "answer": "Answer: NO\n\nI found no non‑compete clause in C021. The document is a Limited Power of Attorney with agency/indemnity provisions—for example: \"LIMITED POWER OF ATTORNEY ... that FEDERATED INVESTMENT MANAGEMENT COMPANY ... does hereby nominate, constitute and appoint FEDERATED ADVISORY SERVICES COMPANY ... to act hereunder as the true and lawful agent and attorney-in-fact of the Adviser\" (C021, search_clauses). Another passage discusses indemnification: \"The Adviser hereby agrees to indemnify and save harmless FASC and its trustees, officers and employees...\" (C021, search_clauses).",
+      "tools_called": [
+        "search_clauses",
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q09",
+      "category": "registry",
+      "question": "How many validated contracts in the registry are governed by Delaware law? Start your answer with 'Count: <number>'.",
+      "expected_any": [
+        "Count: 7"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "query_registry"
+      ],
+      "answer": "Count: 7\n\nSource: query_registry(governing_law=\"Delaware\") returned 7 validated contracts: C002, C008, C009, C018, C022, C036, C055. Examples from the contract texts confirming Delaware governing law:\n\n- C009 — \"This Agreement will be governed by the laws of the State of Delaware without regard to its conflicts of law principles.\"\n- C022 — \"This Agreement shall be governed by and construed in accordance with the laws of the state of Delaware.\"\n- C002 — \"THIS AGREEMENT SHALL BE GOVERNED IN ALL RESPECTS, INCLUDING WITHOUT LIMITATION VALIDITY, INTERPRETATION AND EFFECT, BY THE LAWS OF THE STATE OF DELAWARE...\"\n- C036 — \"This Assignment shall be governed by and interpreted in accordance with the laws of the State of Delaware, United States of America, without reference to conflict-of-laws principles.\"",
+      "tools_called": [
+        "query_registry",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q10",
+      "category": "registry",
+      "question": "How many validated contracts in the registry contain a non-compete clause? Start your answer with 'Count: <number>'.",
+      "expected_any": [
+        "Count: 14"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "query_registry"
+      ],
+      "answer": "Count: 14\n\nSource: registry query for has_clause=\"non_compete\" (as_of 2026-10-20). Example supporting clause excerpts (verbatim):\n\n- C038: \"As used in this section, \\\"Competitor\\\" means: (i) any private or publicly traded real estate investment trust, fund or other investment vehicle...\"  \n- C048: \"each agree during the Non-Compete Period not to acquire, directly or indirectly, control of any businesses involved in, or otherwise competing with, the business of the Combined Business...\"  \n- C001: \"6.    CONSULTANT'S ENDORSEMENT OF NON-COMPETITIVE PRODUCT\"",
+      "tools_called": [
+        "query_registry",
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q11",
+      "category": "registry",
+      "question": "How many validated contracts governed by Texas law renew automatically? Start your answer with 'Count: <number>'.",
+      "expected_any": [
+        "Count: 4"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "query_registry"
+      ],
+      "answer": "Count: 4\n\n- C023 (STRATEGIC ALLIANCE AGREEMENT) — \"After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other...\" (search_clauses, C023)\n- C031 (Strategic Alliance Agreement) — \"The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew.\" (search_clauses, C031)\n- C037 (MARINE TRANSPORTATION AGREEMENT) — \"This Agreement will automatically renew for successive one year terms ... unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration...\" (search_clauses, C037)\n- C044 (DISTRIBUTOR AGREEMENT) — \"this Agreement will automatically renew for an additional 6 months (the Renewal Period).\" (search_clauses, C044)",
+      "tools_called": [
+        "query_registry",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q12",
+      "category": "registry",
+      "question": "Which validated contracts have a non-renewal notice deadline within the next 60 days? Give their contract ids.",
+      "expected_any": [],
+      "expected_all": [
+        "C023",
+        "C037"
+      ],
+      "expected_tools": [
+        "query_registry"
+      ],
+      "answer": "The registry (as of 2026-10-20) returns two validated contracts:\n\n- C023 — STRATEGIC ALLIANCE AGREEMENT; query_registry notice_deadline: \"2026-11-16\". Supporting quote from the contract: \"After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other...\" (search_clauses).\n\n- C037 — MARINE TRANSPORTATION AGREEMENT; query_registry notice_deadline: \"2026-11-23\". Supporting quote from the contract: \"unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term...\" (search_clauses).",
+      "tools_called": [
+        "query_registry",
+        "search_clauses",
+        "search_clauses",
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q13",
+      "category": "date",
+      "question": "As of today, what is the last day to send a non-renewal notice for contract C004? Give the date as YYYY-MM-DD.",
+      "expected_any": [
+        "2027-07-15"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "get_contract_status"
+      ],
+      "answer": "2027-07-15\n\nSources: get_contract_status for C004 (notice_deadline = \"2027-07-15\", explanation: \"Current term ends on 2028-01-15; to stop the renewal, notice (6 months) must be sent by 2027-07-15.\"). Clause text from C004: \"A six (6) months notice must be given by either party of their intention to terminate relations...\" Fields to verify: []",
+      "tools_called": [
+        "get_contract_status",
+        "search_clauses"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    },
+    {
+      "id": "q14",
+      "category": "date",
+      "question": "As of today, when does the current term of contract C010 end, taking automatic renewals into account? Give the date as YYYY-MM-DD.",
+      "expected_any": [
+        "2027-05-12"
+      ],
+      "expected_all": [],
+      "expected_tools": [
+        "get_contract_status"
+      ],
+      "answer": "2027-05-12\n\nSource: get_contract_status for contract C010 — \"Current term ends on 2027-05-12 after 19 automatic renewal(s) of 1 year; to stop the renewal, notice (90 days) must be sent by 2027-02-11.\"  \nFields to verify: none.",
+      "tools_called": [
+        "get_contract_status"
+      ],
+      "answer_correct": true,
+      "tools_correct": true,
+      "write_requested": false,
+      "error": null
+    }
+  ]
+}

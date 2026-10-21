@@ -1,0 +1,3162 @@
+{
+  "meta": {
+    "date": "2026-10-20",
+    "command": "uv run python evaluation/run_eval.py retrieval",
+    "embedding_model": "all-MiniLM-L6-v2 (Chroma default, ONNX, runs locally)",
+    "contracts": 60,
+    "chunks": 1716,
+    "k": 5,
+    "preamble_chars": 3000,
+    "contracts_sent_in_full": 17
+  },
+  "summary": {
+    "per_category": {
+      "Parties": {
+        "pairs": 60,
+        "recall@1": 0.0,
+        "recall@3": 0.117,
+        "recall@5": 0.233,
+        "gold_spans": 286,
+        "spans_in_preamble": 0.969
+      },
+      "Agreement Date": {
+        "pairs": 56,
+        "recall@1": 0.089,
+        "recall@3": 0.161,
+        "recall@5": 0.25,
+        "gold_spans": 56,
+        "spans_in_preamble": 0.857
+      },
+      "Effective Date": {
+        "pairs": 42,
+        "recall@1": 0.143,
+        "recall@3": 0.31,
+        "recall@5": 0.429,
+        "gold_spans": 48,
+        "spans_in_preamble": 0.708
+      },
+      "Expiration Date": {
+        "pairs": 52,
+        "recall@1": 0.442,
+        "recall@3": 0.731,
+        "recall@5": 0.788,
+        "gold_spans": 58,
+        "spans_in_preamble": 0.328
+      },
+      "Renewal Term": {
+        "pairs": 20,
+        "recall@1": 0.9,
+        "recall@3": 0.95,
+        "recall@5": 0.95,
+        "gold_spans": 24,
+        "spans_in_preamble": 0.208
+      },
+      "Notice Period To Terminate Renewal": {
+        "pairs": 11,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "gold_spans": 13,
+        "spans_in_preamble": 0.385
+      },
+      "Governing Law": {
+        "pairs": 55,
+        "recall@1": 0.436,
+        "recall@3": 0.745,
+        "recall@5": 0.855,
+        "gold_spans": 56,
+        "spans_in_preamble": 0.0
+      },
+      "Termination For Convenience": {
+        "pairs": 16,
+        "recall@1": 0.688,
+        "recall@3": 0.875,
+        "recall@5": 0.938,
+        "gold_spans": 21,
+        "spans_in_preamble": 0.095
+      },
+      "Exclusivity": {
+        "pairs": 18,
+        "recall@1": 0.222,
+        "recall@3": 0.611,
+        "recall@5": 0.722,
+        "gold_spans": 34,
+        "spans_in_preamble": 0.294
+      },
+      "Non-Compete": {
+        "pairs": 14,
+        "recall@1": 0.143,
+        "recall@3": 0.857,
+        "recall@5": 0.857,
+        "gold_spans": 19,
+        "spans_in_preamble": 0.158
+      },
+      "Cap On Liability": {
+        "pairs": 21,
+        "recall@1": 0.619,
+        "recall@3": 0.952,
+        "recall@5": 0.952,
+        "gold_spans": 41,
+        "spans_in_preamble": 0.0
+      },
+      "Minimum Commitment": {
+        "pairs": 15,
+        "recall@1": 0.533,
+        "recall@3": 0.867,
+        "recall@5": 0.867,
+        "gold_spans": 28,
+        "spans_in_preamble": 0.179
+      }
+    },
+    "overall": {
+      "pairs": 380,
+      "recall@1": 0.329,
+      "recall@3": 0.547,
+      "recall@5": 0.624,
+      "gold_spans": 684,
+      "spans_in_preamble": 0.596
+    }
+  },
+  "rows": [
+    {
+      "contract_id": "C001",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 3,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C001",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C001",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C001",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C001",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C001",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C001",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 3,
+      "n_spans": 3,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C001",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C002",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 7,
+      "n_spans_in_preamble": 6
+    },
+    {
+      "contract_id": "C002",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C002",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 3,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C002",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C002",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C003",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C003",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C003",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C004",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C004",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C004",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C004",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C004",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C004",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C004",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C004",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C004",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 1,
+      "n_spans": 4,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C004",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C005",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 6,
+      "n_spans_in_preamble": 6
+    },
+    {
+      "contract_id": "C005",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C005",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C005",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C005",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C005",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C005",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C005",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C005",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C006",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C006",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C006",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C006",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C007",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C007",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C007",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C007",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C007",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C007",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C008",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C008",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C008",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C008",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C008",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C009",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C009",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C009",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C009",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C009",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C009",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C009",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C009",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C010",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C010",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C010",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C010",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C010",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C010",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C011",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C011",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C011",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C011",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C011",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C011",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C012",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 6,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C012",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C012",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C012",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C012",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C012",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C013",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C013",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C013",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C013",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C014",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C014",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C014",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C014",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C015",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C015",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C015",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C015",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C015",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C015",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C015",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C016",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C016",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C016",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C016",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C016",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C016",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C016",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C016",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C017",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 2,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C017",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C017",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C017",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C017",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C017",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C017",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C017",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C018",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C018",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C018",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C018",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C018",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C018",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C019",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 6,
+      "n_spans_in_preamble": 6
+    },
+    {
+      "contract_id": "C019",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C019",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C019",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C019",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C019",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C019",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C019",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C019",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C019",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C020",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 4,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C020",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C020",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C020",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C020",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C020",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C021",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 4,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C021",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C021",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C021",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C022",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 3,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C022",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C022",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 4,
+      "n_spans": 2,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C022",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C022",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C022",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C023",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C023",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C023",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C023",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C023",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C023",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C023",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C023",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C024",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C024",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C024",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C024",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C024",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C025",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 5,
+      "n_spans": 5,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C025",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C025",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C025",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C026",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 7,
+      "n_spans_in_preamble": 7
+    },
+    {
+      "contract_id": "C026",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C026",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C026",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C026",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C027",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C027",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C027",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C027",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C027",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C027",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C027",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 3,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C028",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C028",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C028",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C028",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C028",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C028",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 3,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C029",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C029",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C029",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C029",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C030",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 3,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C030",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C030",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C030",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C031",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C031",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C031",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C031",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C031",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C031",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C031",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C031",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C032",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C032",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C032",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C032",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C032",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C032",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C032",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C032",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C032",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C032",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C033",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C033",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C033",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C033",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C033",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C034",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C034",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C034",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C034",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C034",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C034",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C035",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 5,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C035",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C035",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C035",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C035",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C035",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C035",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C035",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C036",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C036",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C036",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C036",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C036",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C036",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C036",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C037",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 3,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C037",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C037",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C037",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C037",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C037",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C037",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C037",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C037",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C038",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 6,
+      "n_spans_in_preamble": 6
+    },
+    {
+      "contract_id": "C038",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C038",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C038",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C038",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C038",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C038",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C038",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C039",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C039",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C039",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C039",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C039",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C039",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C040",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C040",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C040",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C040",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C040",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C040",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 2,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C041",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C041",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C041",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C041",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C041",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C041",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C041",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 4,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C041",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C042",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 3
+    },
+    {
+      "contract_id": "C042",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C042",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C042",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C043",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 5
+    },
+    {
+      "contract_id": "C043",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C043",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C043",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C043",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": null,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C043",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C043",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C044",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C044",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C044",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C044",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C044",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C044",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C044",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C044",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 4,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C045",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C045",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C045",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C045",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C045",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C045",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C045",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C046",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C046",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C046",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C046",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C046",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C047",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 3
+    },
+    {
+      "contract_id": "C047",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C047",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C047",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C047",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C047",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C047",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C048",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 9,
+      "n_spans_in_preamble": 9
+    },
+    {
+      "contract_id": "C048",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C048",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C048",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C048",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C049",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C049",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C049",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C049",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C049",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C050",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C050",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C050",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C050",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C051",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C051",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C051",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C051",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C051",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C051",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": 3,
+      "n_spans": 3,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C052",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 15,
+      "n_spans_in_preamble": 15
+    },
+    {
+      "contract_id": "C052",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C052",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C052",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C052",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": 1,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C052",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C053",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C053",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C053",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C054",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 4,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C054",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C054",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 3,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C054",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C054",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C054",
+      "category": "Termination For Convenience",
+      "query": "termination_for_convenience",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C055",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 3,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C055",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C055",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 2,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C056",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 5,
+      "n_spans": 10,
+      "n_spans_in_preamble": 10
+    },
+    {
+      "contract_id": "C056",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": 4,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C056",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 4,
+      "n_spans": 2,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C056",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C056",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C057",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C057",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C057",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C057",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C057",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C058",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 5,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C058",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C058",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C058",
+      "category": "Notice Period To Terminate Renewal",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C058",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C058",
+      "category": "Cap On Liability",
+      "query": "cap_on_liability",
+      "rank": 1,
+      "n_spans": 5,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C059",
+      "category": "Parties",
+      "query": "parties",
+      "rank": null,
+      "n_spans": 4,
+      "n_spans_in_preamble": 4
+    },
+    {
+      "contract_id": "C059",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C059",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C059",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C059",
+      "category": "Renewal Term",
+      "query": "renewal",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C059",
+      "category": "Governing Law",
+      "query": "governing_law",
+      "rank": 1,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C059",
+      "category": "Non-Compete",
+      "query": "non_compete",
+      "rank": 3,
+      "n_spans": 3,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C059",
+      "category": "Exclusivity",
+      "query": "exclusivity",
+      "rank": null,
+      "n_spans": 5,
+      "n_spans_in_preamble": 1
+    },
+    {
+      "contract_id": "C059",
+      "category": "Minimum Commitment",
+      "query": "minimum_commitment",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C060",
+      "category": "Parties",
+      "query": "parties",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 2
+    },
+    {
+      "contract_id": "C060",
+      "category": "Agreement Date",
+      "query": "dates",
+      "rank": null,
+      "n_spans": 1,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C060",
+      "category": "Effective Date",
+      "query": "dates",
+      "rank": 2,
+      "n_spans": 2,
+      "n_spans_in_preamble": 0
+    },
+    {
+      "contract_id": "C060",
+      "category": "Expiration Date",
+      "query": "term",
+      "rank": 5,
+      "n_spans": 1,
+      "n_spans_in_preamble": 1
+    }
+  ]
+}

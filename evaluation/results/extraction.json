@@ -1,0 +1,3640 @@
+{
+  "meta": {
+    "date": "2026-10-21",
+    "command": "uv run python evaluation/run_eval.py extraction --n 30 --yes",
+    "model": "azure_openai:gpt-5-mini",
+    "corpus_contracts": 60,
+    "first_id": "C001",
+    "last_id": "C030",
+    "usage": {
+      "calls": 30,
+      "input_tokens": 115769,
+      "output_tokens": 105581,
+      "cost_usd": 0.2401
+    },
+    "prices_known": true,
+    "rescored_on": "2026-10-21"
+  },
+  "summary": {
+    "contracts": 30,
+    "failed_extractions": 0,
+    "scored_values": 401,
+    "overall_accuracy": 0.885,
+    "baseline_accuracy": 0.461,
+    "per_field": {
+      "document_name": {
+        "scored": 30,
+        "accuracy": 1.0,
+        "baseline": 0.0
+      },
+      "parties": {
+        "scored": 30,
+        "accuracy": 0.9,
+        "baseline": 0.0
+      },
+      "agreement_date": {
+        "scored": 27,
+        "accuracy": 0.926,
+        "baseline": 0.037
+      },
+      "effective_date": {
+        "scored": 26,
+        "accuracy": 0.692,
+        "baseline": 0.308
+      },
+      "expiration_date": {
+        "scored": 20,
+        "accuracy": 0.7,
+        "baseline": 0.15
+      },
+      "renewal_term": {
+        "scored": 29,
+        "accuracy": 1.0,
+        "baseline": 0.69
+      },
+      "notice_period_to_terminate_renewal": {
+        "scored": 29,
+        "accuracy": 0.897,
+        "baseline": 0.793
+      },
+      "auto_renewal": {
+        "scored": 30,
+        "accuracy": 1.0,
+        "baseline": 0.7
+      },
+      "governing_law": {
+        "scored": 30,
+        "accuracy": 0.933,
+        "baseline": 0.067
+      },
+      "termination_for_convenience": {
+        "scored": 30,
+        "accuracy": 0.767,
+        "baseline": 0.767
+      },
+      "exclusivity": {
+        "scored": 30,
+        "accuracy": 0.867,
+        "baseline": 0.7
+      },
+      "non_compete": {
+        "scored": 30,
+        "accuracy": 0.9,
+        "baseline": 0.667
+      },
+      "cap_on_liability": {
+        "scored": 30,
+        "accuracy": 0.9,
+        "baseline": 0.667
+      },
+      "minimum_commitment": {
+        "scored": 30,
+        "accuracy": 0.833,
+        "baseline": 0.767
+      }
+    },
+    "party_recall": 0.952,
+    "flag_rate": 0.085,
+    "accuracy_not_flagged": 0.91,
+    "accuracy_flagged": 0.618,
+    "flagged_values": 34,
+    "avg_context_chars": 13827,
+    "share_full_text": 0.233
+  },
+  "rows": [
+    {
+      "contract_id": "C001",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "to_verify": [
+        "minimum_commitment"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15747,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C001",
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": [
+          "TOM WATSON",
+          "ADAMS GOLF, LTD."
+        ],
+        "agreement_date": "2005-01-13",
+        "effective_date": "2004-09-01",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "State of Kansas",
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "ENDORSEMENT AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "This Agreement is entered into on January 13, 2005 between professional golfer, TOM WATSON, (hereinafter referred to as \"CONSULTANT\") and ADAMS GOLF, LTD. (hereinafter referred to as \"ADAMS GOLF\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Agreement is entered into on January 13, 2005 between professional golfer, TOM WATSON, (hereinafter referred to as \"CONSULTANT\") and ADAMS GOLF, LTD. (hereinafter referred to as \"ADAMS GOLF\")."
+          },
+          {
+            "field": "effective_date",
+            "quote": "The Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****]."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed and construed according to the laws of the State of Kansas."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "CONSULTANT hereby gives and grants to ADAMS GOLF the exclusive right and license to use CONSULTANT'S ENDORSEMENT in connection with the manufacture, sale, distribution, advertising and promotion of PRODUCT in the CONTRACT TERRITORY."
+          },
+          {
+            "field": "non_compete",
+            "quote": "During the term of this Agreement, unless otherwise authorized at the sole discretion of ADAMS GOLF in writing, CONSULTANT shall not: A.give the right to use or permit the use of CONSULTANT'S name, facsimile signature, nickname, voice or likeness to any other manufacturer or seller of PRODUCT;"
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "1.[*****] 2.Sufficient [*****] to maintain total minimum of [*****] ADAMS GOLF  [*****] (includes [*****])[*****] at all times 3.[*****] 4.[*****] (CONSULTANT may continue to place the [*****] logo on the [*****] consistent with historical practice.)"
+          }
+        ],
+        "to_verify": [
+          "minimum_commitment"
+        ]
+      },
+      "gold": {
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": "TOM WATSON (\"CONSULTANT\"); ADAMS GOLF, LTD. (\"ADAMS GOLF\")",
+        "agreement_date": "1/13/05",
+        "effective_date": "9/1/04",
+        "expiration_date": "[]/[]/[]",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Kansas",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C002",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": false,
+        "agreement_date": true,
+        "effective_date": null,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": null,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "governing_law"
+      ],
+      "parties_matched": 2,
+      "parties_total": 3,
+      "context_chars": 14967,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C002",
+        "document_name": "COOPERATION AGREEMENT",
+        "parties": [
+          "ValueAct Group",
+          "Allison Transmission Holdings, Inc.",
+          "Gregory P. Spivy"
+        ],
+        "agreement_date": "2014-12-12",
+        "effective_date": "2014-12-12",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "Delaware",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "COOPERATION AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "This Cooperation Agreement (this \"Agreement\") dated December 12, 2014, is by and among the persons and entities listed on Schedule A (collectively, the \"ValueAct Group\", and individually a \"member\" of the ValueAct Group), Allison Transmission Holdings, Inc. (the \"Company\") and Gregory P. Spivy, in his individual capacity and as a member of the ValueAct Group (the \"ValueAct Designee\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Cooperation Agreement (this \"Agreement\") dated December 12, 2014, is by and among the persons and entities listed on Schedule A (collectively, the \"ValueAct Group\", and individually a \"member\" of the ValueAct Group), Allison Transmission Holdings, Inc. (the \"Company\") and Gregory P. Spivy, in his individual capacity and as a member of the ValueAct Group (the \"ValueAct Designee\")."
+          },
+          {
+            "field": "effective_date",
+            "quote": "This Agreement is effective as of the date hereof and shall remain in full force and effect for the period (the \"Covered Period\") commencing on the date hereof and ending on the date that is the earliest of:"
+          },
+          {
+            "field": "governing_law",
+            "quote": "to enforce specifically the terms and provisions of this Agreement exclusively in the Court of Chancery or other federal or state courts of the State of Delaware"
+          }
+        ],
+        "to_verify": [
+          "governing_law"
+        ]
+      },
+      "gold": {
+        "document_name": "Cooperation Agreement",
+        "parties": "VA Partners I, LLC, ValueAct Capital Master Fund, L.P., ValueAct Capital Management, L.P., ValueAct Capital Management, LLC, ValueAct Holdings, L.P. (collectively, the “ValueAct Group”, and individually a “member” of the ValueAct Group); Allison Transmission Holdings, Inc. (the “Company”); Gregory P. Spivy (the “ValueAct Designee”)",
+        "agreement_date": "12/12/14",
+        "effective_date": "",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Delaware",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C003",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "perpetual"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15738,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C003",
+        "document_name": "MICOA AGENCY AGREEMENT",
+        "parties": [
+          "Mutual Insurance Corporation of America",
+          "Stratton, Cheeseman & Walsh-Nevada, Inc."
+        ],
+        "agreement_date": "1999-05-25",
+        "effective_date": "1999-05-25",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "1 year",
+        "notice_period_to_terminate_renewal": "120 days",
+        "governing_law": "Nevada",
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "EXHIBIT 10.26                                       MICOA                                 AGENCY AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "Mutual Insurance Corporation of America, a Michigan insurance corporation (MICOA) and Stratton, Cheeseman & Walsh-Nevada, Inc., a Nevada corporation, (\"Agency\"), (sometimes commonly referred to as the Parties) agree as follows:"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "Signed and effective this 25th day of May, 1999."
+          },
+          {
+            "field": "effective_date",
+            "quote": "Signed and effective this 25th day of May, 1999."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "This Agreement shall terminate, subject to any automatic renewal or extension for one year as required by law, upon either party giving at least one hundred twenty (120) days advance written notice to the other, if not otherwise contrary to applicable law or this Agreement."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "This Agreement shall terminate, subject to any automatic renewal or extension for one year as required by law, upon either party giving at least one hundred twenty (120) days advance written notice to the other, if not otherwise contrary to applicable law or this Agreement."
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "This Agreement shall terminate, subject to any automatic renewal or extension for one year as required by law, upon either party giving at least one hundred twenty (120) days advance written notice to the other, if not otherwise contrary to applicable law or this Agreement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be interpreted under the laws of the State of Nevada."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "This Agreement shall terminate, subject to any automatic renewal or extension for one year as required by law, upon either party giving at least one hundred twenty (120) days advance written notice to the other, if not otherwise contrary to applicable law or this Agreement."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "in Nevada, Agency agrees not to sell any competing                   professional liability products in Nevada, without the written                   consent of MICOA."
+          },
+          {
+            "field": "non_compete",
+            "quote": "In return for this payment, for a two-year period following the termination date, Agency will not directly or indirectly sell any professional liability insurance to any individuals or entities who were MICOA insureds in Nevada at the time of termination of this Agreement."
+          }
+        ],
+        "to_verify": [
+          "perpetual"
+        ]
+      },
+      "gold": {
+        "document_name": "AGENCY AGREEMENT",
+        "parties": "Mutual Insurance Corporation of America (MICOA); Stratton, Cheeseman & Walsh-Nevada, Inc. (\"Agency\"); (sometimes commonly referred to as the Parties)",
+        "agreement_date": "5/25/99",
+        "effective_date": "5/25/99",
+        "expiration_date": "Perpetual",
+        "renewal_term": "1 year",
+        "notice_period_to_terminate_renewal": "120 days",
+        "governing_law": "Nevada",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C004",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15025,
+      "used_full_text": false,
+      "computed_term_end": "2028-01-15",
+      "predicted": {
+        "contract_id": "C004",
+        "document_name": "ODM SUPPLY AGREEMENT",
+        "parties": [
+          "ORGANIC PREPARATIONS INC.",
+          "AGAPE ATP INTERNATIONAL HOLDING LIMITED"
+        ],
+        "agreement_date": "2018-01-15",
+        "effective_date": "2018-01-15",
+        "expiration_date": null,
+        "initial_term": "10 years",
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "10 years",
+        "notice_period_to_terminate_renewal": "6 months",
+        "governing_law": "England",
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "ODM SUPPLY AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "BETWEEN: ORGANIC PREPARATIONS INC. 2nd Floor, Transpacific Haus Lini Highway, Port Vila. Vanuatu ('the Manufacturer') of one part AND: AGAPE ATP INTERNATIONAL HOLDING LIMITED Unit 05, 4F, Energy Plaza No. 92, Granville Road Tsim Sha Tsui East Kowloon, Hong Kong ('the Customer') of the other part."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "THIS AGREEMENT is made on the 15t h day of January 2018."
+          },
+          {
+            "field": "effective_date",
+            "quote": "This agreement commences upon execution of this document."
+          },
+          {
+            "field": "initial_term",
+            "quote": "This agreement is for a term of ten (10) years."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "This agreement will be automatically renewed at the end of every ten (10) year term, with each subsequent term of renewal being for a ten (10) year term."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "This agreement will be automatically renewed at the end of every ten (10) year term, with each subsequent term of renewal being for a ten (10) year term."
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "A six (6) months notice must be given by either party of their intention to terminate relations due to any reason other than breach of this agreement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This agreement shall be governed by the Laws of England (English common and statutory Law)."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "A six (6) months notice must be given by either party of their intention to terminate relations due to any reason other than breach of this agreement."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "The Manufacturer wishes to appoint the Customer to be the sole and exclusive agent for the promotion, sales, marketing distribution and administration of the Products listed in schedule A of this agreement."
+          },
+          {
+            "field": "non_compete",
+            "quote": "covenants not to sell any product listed in this agreement, or product name (as listed in schedule A of this agreement) to any other party without prior written consent of the Customer."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "marketing, distribution and administration of the products listed in schedule A of this agreement based on minimum annual product purchase requirements as listed in Schedule B of this agreement."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "ODM SUPPLY AGREEMENT",
+        "parties": "ORGANIC PREPARATIONS INC. (\"the Manufacturer\"); AGAPE ATP INTERNATIONAL HOLDING LIMITED (\"the Customer\")",
+        "agreement_date": "1/15/18",
+        "effective_date": "1/15/18",
+        "expiration_date": "1/15/28",
+        "renewal_term": "successive 10 years",
+        "notice_period_to_terminate_renewal": "6 months",
+        "governing_law": "England",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C005",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false
+      },
+      "to_verify": [
+        "cap_on_liability"
+      ],
+      "parties_matched": 3,
+      "parties_total": 3,
+      "context_chars": 15287,
+      "used_full_text": false,
+      "computed_term_end": "2021-02-01",
+      "predicted": {
+        "contract_id": "C005",
+        "document_name": "JOINT CONTENT LICENSE AGREEMENT",
+        "parties": [
+          "WPT Enterprises, Inc.",
+          "ZYNGA INC.",
+          "ZYNGA GAME IRELAND LIMITED"
+        ],
+        "agreement_date": "2018-02-01",
+        "effective_date": "2018-02-01",
+        "expiration_date": null,
+        "initial_term": "3 years",
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "2 years",
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "California",
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "This JOINT CONTENT LICENSE AGREEMENT (the \"Agreement\"), dated February 1, 2018 (the \"Effective Date\")"
+          },
+          {
+            "field": "parties",
+            "quote": "is made by and between WPT Enterprises, Inc., a Delaware corporation, with offices located at 1920 Main Street, Suite 1150, Irvine, CA 92614 (\"WPT\"), and ZYNGA INC., a Delaware corporation with offices located at 699 8th Street, San Francisco CA, 94103 (\"Zynga US\") and ZYNGA GAME IRELAND LIMITED"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "dated February 1, 2018 (the \"Effective Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "dated February 1, 2018 (the \"Effective Date\")"
+          },
+          {
+            "field": "initial_term",
+            "quote": "This Agreement will be in effect for three (3) years from the Effective Date (\"Initial Term\")"
+          },
+          {
+            "field": "perpetual",
+            "quote": "This Agreement will be in effect for three (3) years from the Effective Date (\"Initial Term\")"
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "This Agreement shall automatically extend for an additional two (2) years on the same terms herein (\"Renewal Term\") provided WPT receives payments greater than twelve million U.S. dollars ($12,000,000) within the Initial Term."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "This Agreement shall automatically extend for an additional two (2) years on the same terms herein (\"Renewal Term\")"
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement will for all purposes be governed by and interpreted in accordance with the laws of the State of California"
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "In the event that any of these events of default should occur and a party elects to exercise its right to terminate this Agreement, such party shall give notice of termination in writing to the other party, which notice shall specify in reasonable detail the event(s) of default that give rise to such termination."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "WPT or its affiliates shall not authorize a Zynga Competitor to commercially exploit the Licensed Property in connection with social poker gaming via a license similar to the license granted herein for the Term."
+          },
+          {
+            "field": "non_compete",
+            "quote": "A \"Zynga Competitor\" means: 1) Aristocrat Technologies Australia Pty Ltd. Or Big Fish Games, Inc.; 2) HUUUGE Inc.; 3) Activision Blizzard, Inc., King.com Ltd. Or King.com (US) LLC; 4) Scientific Games Corporation; 5) Tencent Holdings Limited; and 6) Murka Ltd."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "Zynga will pay WPT three million U.S. dollars ($3,000,000) per year according to the following schedule (which the parties may alter upon mutual agreement) (the \"Annual Minimum Guarantee\"):"
+          }
+        ],
+        "to_verify": [
+          "cap_on_liability"
+        ]
+      },
+      "gold": {
+        "document_name": "JOINT CONTENT LICENSE AGREEMENT",
+        "parties": "WPT Enterprises, Inc. (“WPT”); ZYNGA INC. (“Zynga US”); ZYNGA GAME IRELAND LIMITED (\"Zynga Ireland\", and together with Zynga US and their respective Affiliates, “Zynga”)",
+        "agreement_date": "2/1/18",
+        "effective_date": "2/1/18",
+        "expiration_date": "2/1/21",
+        "renewal_term": "2 years",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "California",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "Yes",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C006",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "expiration_date",
+        "governing_law",
+        "initial_term",
+        "termination_for_convenience"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 11841,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C006",
+        "document_name": "JACKSONVILLE JAGUARS SPONSORSHIP AGREEMENT",
+        "parties": [
+          "Jacksonville Jaguars, LLC",
+          "The ARC Group, Inc."
+        ],
+        "agreement_date": "2017-11-27",
+        "effective_date": "2018-04-01",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": null,
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Exhibit 10.1   JACKSONVILLE JAGUARS SPONSORSHIP AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "by and between Jacksonville Jaguars, LLC, a Delaware limited liability company (\"Club\"), and The ARC Group, Inc., a Florida corporation (owner and operator of Dick's Wings and Grill) (\"Sponsor\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Sponsorship Agreement (this \"Agreement\") is entered into as of November 27, 2017 (the \"Execution Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "The term of this Agreement (the \"Term\") shall commence as of April 1, 2018 (the \"Effective Date\")"
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "Sponsor shall pay Club the Annual Fee for each Contract Year of this Agreement in six (6) equal installments, each due on or prior to the 1st of each month between June and November of the applicable Contract Year."
+          }
+        ],
+        "to_verify": [
+          "expiration_date",
+          "governing_law",
+          "initial_term",
+          "termination_for_convenience"
+        ]
+      },
+      "gold": {
+        "document_name": "JACKSONVILLE JAGUARS SPONSORSHIP AGREEMENT",
+        "parties": "Jacksonville Jaguars, LLC (\"Club\"); The ARC Group, Inc. (\"Sponser\")",
+        "agreement_date": "11/27/17",
+        "effective_date": "4/1/18",
+        "expiration_date": "2/28/23",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C007",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "notice_period_to_terminate_renewal"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15318,
+      "used_full_text": true,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C007",
+        "document_name": "FORM OF BLOCKCHAIN ADMINISTRATION AND DEVELOPMENT AGREEMENT BETWEEN ARCA U.S. TREASURY FUND AND ARCA CAPITAL MANAGEMENT, LLC",
+        "parties": [
+          "ARCA U.S. TREASURY FUND",
+          "ARCA CAPITAL MANAGEMENT, LLC"
+        ],
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "initial_term": "2 years",
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "1 year",
+        "notice_period_to_terminate_renewal": "60 days",
+        "governing_law": "New York",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "FORM OF BLOCKCHAIN ADMINISTRATION AND DEVELOPMENT AGREEMENT BETWEEN ARCA U.S. TREASURY FUND AND ARCA CAPITAL MANAGEMENT, LLC"
+          },
+          {
+            "field": "parties",
+            "quote": "This Agreement (\"Agreement\") is made as of [___], 2020 by and between ARCA U.S. TREASURY FUND, a Delaware statutory trust (the \"Fund\"), and ARCA CAPITAL MANAGEMENT, LLC, a Delaware limited liability company (the \"Blockchain Administrator\")."
+          },
+          {
+            "field": "initial_term",
+            "quote": "This Agreement shall continue in effect for two years from the date hereof, and thereafter shall continue automatically for successive annual periods, provided that such continuance is specifically approved at least annually by (A) the vote of the Board, or by the vote of a majority of the outstanding voting securities of the Fund and (B) the vote of a majority of the Fund's directors who are not parties to this Agreement or \"interested persons\" (as such term is defined in Section 2(a)(19) of the Investment Fund Act) of any such party, in accordance with the requirements of the Investment Fund Act."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "and thereafter shall continue automatically for successive annual periods, provided that such continuance is specifically approved at least annually by (A) the vote of the Board, or by the vote of a majority of the outstanding voting securities of the Fund and (B) the vote of a majority of the Fund's directors who are not parties to this Agreement or \"interested persons\" (as such term is defined in Section 2(a)(19) of the Investment Fund Act) of any such party, in accordance with the requirements of the Investment Fund Act."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "and thereafter shall continue automatically for successive annual periods"
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "This Agreement may be terminated at any time, without the payment of any penalty, upon 60 days' written notice, by the vote of a majority of the outstanding voting securities of the Fund or by the vote of the Fund's Trustees or by the Blockchain Administrator."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be construed in accordance with the laws of the State of New York applicable to contracts formed and to be performed entirely within the State of New York, without regard to conflict of laws principles, and in accordance with the applicable provisions of the Investment Fund Act."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "This Agreement may be terminated at any time, without the payment of any penalty, upon 60 days' written notice, by the vote of a majority of the outstanding voting securities of the Fund or by the vote of the Fund's Trustees or by the Blockchain Administrator."
+          }
+        ],
+        "to_verify": [
+          "notice_period_to_terminate_renewal"
+        ]
+      },
+      "gold": {
+        "document_name": "BLOCKCHAIN ADMINISTRATION AND DEVELOPMENT AGREEMENT",
+        "parties": "ARCA U.S. TREASURY FUND (\"Fund\"); ARCA CAPITAL MANAGEMENT, LLC (\"Blockchain Administrator\")",
+        "agreement_date": "[]/[]/2020",
+        "effective_date": "[]/[]/2020",
+        "expiration_date": "[]/[]/2022",
+        "renewal_term": "successive 1 year",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "New York",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C008",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 13421,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C008",
+        "document_name": "FORM OF TRADEMARK LICENSE AGREEMENT",
+        "parties": [
+          "ARCONIC INC.",
+          "ARCONIC ROLLED PRODUCTS CORP."
+        ],
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "State of Delaware",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Exhibit 2.7 FORM OF TRADEMARK LICENSE AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "by and between ARCONIC INC., a corporation organized under the laws of Delaware (\"Licensee\") and ARCONIC ROLLED PRODUCTS CORP., a corporation organized under the laws of Delaware (\"Licensor\")."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware without regard to its conflicts of law principles."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "FORM OF TRADEMARK LICENSE AGREEMENT",
+        "parties": "ARCONIC INC. (\"Licensee\"); ARCONIC ROLLED PRODUCTS CORP. (\"Licensor\")",
+        "agreement_date": "[]/[]/2020",
+        "effective_date": "[]/[]/2020",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Delaware",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C009",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15879,
+      "used_full_text": false,
+      "computed_term_end": "2024-10-31",
+      "predicted": {
+        "contract_id": "C009",
+        "document_name": "MASTER SUPPLY AGREEMENT",
+        "parties": [
+          "Premier Nutrition Company, LLC",
+          "Fonterra (USA) Inc."
+        ],
+        "agreement_date": "2019-10-31",
+        "effective_date": "2019-10-31",
+        "expiration_date": null,
+        "initial_term": "5 years",
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "5 years",
+        "notice_period_to_terminate_renewal": "12 months",
+        "governing_law": "State of Delaware",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "MASTER SUPPLY AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "Fonterra (USA) Inc. Premier Nutrition Company, LLC"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "THIS MASTER SUPPLY AGREEMENT (\"Agreement\") is made as of 31 October 2019 (\"Effective Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "THIS MASTER SUPPLY AGREEMENT (\"Agreement\") is made as of 31 October 2019 (\"Effective Date\")"
+          },
+          {
+            "field": "initial_term",
+            "quote": "This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years, and will automatically renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 months prior to the expiration of the then-current term, unless terminated as permitted under this Agreement."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years, and will automatically renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 months prior to the expiration of the then-current term, unless terminated as permitted under this Agreement."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years, and will automatically renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 months prior to the expiration of the then-current term, unless terminated as permitted under this Agreement."
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "no less than 12 months prior to the expiration of the then-current term"
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement will be governed by the laws of the State of Delaware without regard to its conflicts of law principles."
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "The maximum liability of one Party to the other Party and its affiliates in relation to this Agreement will be [***] (\"Liability Cap\"), provided however that:"
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "MASTER SUPPLY AGREEMENT",
+        "parties": "Premier Nutrition Company, LLC, (\"Buyer\" or \"PNC\"); Fonterra (USA) Inc., (\"Supplier\" or \"Fonterra\"); (each \"Party\", collectively \"Parties\")",
+        "agreement_date": "10/31/19",
+        "effective_date": "10/31/19",
+        "expiration_date": "10/31/24",
+        "renewal_term": "5 years",
+        "notice_period_to_terminate_renewal": "12 months",
+        "governing_law": "Delaware",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C010",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": false,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 11539,
+      "used_full_text": true,
+      "computed_term_end": "2008-05-12",
+      "predicted": {
+        "contract_id": "C010",
+        "document_name": "VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+        "parties": [
+          "YourNetPlus.com, Inc.",
+          "Kingdom Connect, Inc."
+        ],
+        "agreement_date": "2003-05-12",
+        "effective_date": "2003-05-12",
+        "expiration_date": null,
+        "initial_term": "5 years",
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "1 year",
+        "notice_period_to_terminate_renewal": "90 days",
+        "governing_law": "New York",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "VISP WEB SITE BUILDING AND HOSTING AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "Kingdom Connect, Inc.                         YourNetPlus.com"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Agreement is made on this 12th day of May 2003"
+          },
+          {
+            "field": "effective_date",
+            "quote": "Date:      5/12/03"
+          },
+          {
+            "field": "initial_term",
+            "quote": "This agreement shall be for a term of five years from the date of this document."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "This agreement shall renew automatically each year thereafter, unless either party serves written notice of its intention not to renew, on the other at least 90 days prior to the expiration of the then current term of this agreement."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "This agreement shall renew automatically each year thereafter"
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "at least 90 days prior to the expiration of the then current term of this agreement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "All questions regarding the validity, interpretation, performance and enforcement of the provisions of this Agreement shall be governed by the laws of the state of New York."
+          },
+          {
+            "field": "non_compete",
+            "quote": "KCI pledges that it will not circumvent the relationships among venders, providers and clients developed by Provider either directly or indirectly, during the contract period and for a period of up to 2 (two) years following termination of this contract"
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "Provider agrees to provide VISP setup, maintenance, and technical support services for five thousand (5,000) websites for KCI's customers over the next five years."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+        "parties": "YourNetPlus.com, Inc. (\"Provider\"); Kingdom Connect, Inc. (\"KCI\")",
+        "agreement_date": "5/12/03",
+        "effective_date": "",
+        "expiration_date": "5/12/08",
+        "renewal_term": "successive 1 year",
+        "notice_period_to_terminate_renewal": "90 days",
+        "governing_law": "New York",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C011",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 16228,
+      "used_full_text": false,
+      "computed_term_end": "2016-05-31",
+      "predicted": {
+        "contract_id": "C011",
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": [
+          "GENO AURIEMMA",
+          "BERKSHIRE BANK"
+        ],
+        "agreement_date": "2012-05-14",
+        "effective_date": "2012-05-14",
+        "expiration_date": "2016-05-31",
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "Connecticut",
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Exhibit 10.16   ENDORSEMENT AGREEMENT     THIS ENDORSEMENT AGREEMENT (\"Agreement\")"
+          },
+          {
+            "field": "parties",
+            "quote": "THIS ENDORSEMENT AGREEMENT (\"Agreement\") by and between GENO AURIEMMA (\"Auriemma\") and BERKSHIRE BANK, a  Massachusetts savings bank with its principal place of business at 24 North Street, Pittsfield, MA 01210 (\"Berkshire\")"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "5/14/12    Sean A. Gray"
+          },
+          {
+            "field": "effective_date",
+            "quote": "\"CONTRACT PERIOD\" means that period of time commencing upon the full execution of this Agreement by both Parties"
+          },
+          {
+            "field": "expiration_date",
+            "quote": "\"CONTRACT PERIOD\" means that period of time commencing upon the full execution of this Agreement by both Parties and terminating on May 31, 2016 unless sooner terminated under this Agreement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Connecticut."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "3. EXCLUSIVITY. Auriemma expressly agrees and undertakes that: a) The right to use the Auriemma Identification has not been previously granted nor will it be granted to anyone other than Berkshire for use during the Contract Period within the Contract Territory in connection with the advertisement, promotion and sale of products and services which are the same as or similar to any of the Financial Services;"
+          },
+          {
+            "field": "non_compete",
+            "quote": "b) Auriemma will not enter into any arrangement or agreement, which enables any Berkshire Competitor to be endorsed by Auriemma (whether by using the Auriemma Identification, Auriemma providing services similar to the Endorsement Services, or otherwise) during the Contract Period within the Contract Territory."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "ENDORSEMENT AGREEMENT",
+        "parties": "Geno Auriemma (Auriemma); Berkshire Bank (Berkshire)(\"Party\" or \"Parties\")",
+        "agreement_date": "5/17/12",
+        "effective_date": "",
+        "expiration_date": "5/31/16",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Connecticut",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C012",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "to_verify": [
+        "minimum_commitment",
+        "parties"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 8852,
+      "used_full_text": true,
+      "computed_term_end": "2008-12-31",
+      "predicted": {
+        "contract_id": "C012",
+        "document_name": "Sponsorship Agreement",
+        "parties": [
+          "R. C. Boyd Enterprises, LLC",
+          "Cano Petroleum, Inc."
+        ],
+        "agreement_date": "2007-12-05",
+        "effective_date": "2008-01-01",
+        "expiration_date": "2008-12-31",
+        "initial_term": "1 year",
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "State of Texas",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Sponsorship Agreement"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "THIS AGREEMENT made this 5th day of December, 2007,"
+          },
+          {
+            "field": "effective_date",
+            "quote": "to be effective January 1, 2008."
+          },
+          {
+            "field": "expiration_date",
+            "quote": "The term of this Agreement shall be one (1) year, commencing January 1, 2008 and ending on December 31, 2008."
+          },
+          {
+            "field": "initial_term",
+            "quote": "The term of this Agreement shall be one (1) year,"
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Texas"
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "The Company shall produce no less than forty (40) original episodes of the Show per year;"
+          }
+        ],
+        "to_verify": [
+          "minimum_commitment",
+          "parties"
+        ]
+      },
+      "gold": {
+        "document_name": "Sponsorship Agreement",
+        "parties": "R. C. Boyd Enterprises, LLC (\"Company\" or \"Boyd\"); Cano Petroleum, Inc. (\"Sponsor\" or \"Cano\")",
+        "agreement_date": "12/5/07",
+        "effective_date": "1/1/08",
+        "expiration_date": "12/31/08",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Texas",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C013",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": null,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": null,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "to_verify": [
+        "exclusivity",
+        "governing_law",
+        "initial_term",
+        "parties"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 13226,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C013",
+        "document_name": "Project Cooperation Agreement",
+        "parties": [
+          "Xi'an Zhonghong New Energy Technology Co., Ltd.",
+          "Boxing County Chengli Gas Supply Co., Ltd."
+        ],
+        "agreement_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": null,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Project Cooperation Agreement   July 2013"
+          },
+          {
+            "field": "exclusivity",
+            "quote": "Party A and B agree to have long-term cooperation for current and further recycling energy projects. Party A has priority to develop further recycling energy projects for Party B."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "From the starting day of the project, Party B must ensure that the coking system works properly and working hours of the CDQ system must be no less than 8,000 hours/year. Party A must ensure the waste heat power generation system of CDQ working hours no less than 7,200 hours/year."
+          }
+        ],
+        "to_verify": [
+          "exclusivity",
+          "governing_law",
+          "initial_term",
+          "parties"
+        ]
+      },
+      "gold": {
+        "document_name": "Cooperation Agreement",
+        "parties": "Xi'an Zhonghong New Energy Technology Co., Ltd. (\"Party A\"); Boxing County Chengli Gas Supply Co., Ltd. (\"Party B\")",
+        "agreement_date": "07/[]/2013",
+        "effective_date": "",
+        "expiration_date": "07/[]/2033",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C014",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15383,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C014",
+        "document_name": "SERVICING AGREEMENT",
+        "parties": [
+          "CURO RECEIVABLES FINANCE II, LLC",
+          "CURO MANAGEMENT, LLC"
+        ],
+        "agreement_date": "2020-04-08",
+        "effective_date": "2020-04-08",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "New York",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "SERVICING AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "This SERVICING AGREEMENT (this \"Agreement\") is entered into as of April 8, 2020, by and between CURO RECEIVABLES FINANCE II, LLC, a Delaware limited liability company (the \"Owner\"), and CURO MANAGEMENT, LLC, a Delaware limited liability company, as servicer (the \"Servicer\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "Dated as of April 8, 2020"
+          },
+          {
+            "field": "effective_date",
+            "quote": "(a) The Owner authorizes Curo Management, LLC, to act, and Curo Management, LLC, agrees to act, as an independent contractor, as the Servicer effective upon the date hereof."
+          },
+          {
+            "field": "governing_law",
+            "quote": "Section 16. Governing Law. THIS AGREEMENT SHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK, WITHOUT REFERENCE TO ITS CONFLICT OF LAW PROVISIONS (OTHER THAN SECTION 5-1401 OF THE GENERAL OBLIGATIONS LAW), AND THE OBLIGATIONS, RIGHTS AND REMEDIES OF THE PARTIES HEREUNDER SHALL BE DETERMINED IN ACCORDANCE WITH SUCH LAWS."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "SERVICING AGREEMENT",
+        "parties": "CURO RECEIVABLES FINANCE II, LLC (\"Owner\"); CURO MANAGEMENT, LLC (\"Servicer\")",
+        "agreement_date": "4/8/20",
+        "effective_date": "",
+        "expiration_date": "perpetual",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "New York",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C015",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 14839,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C015",
+        "document_name": "WHOLESALE MARKETING AGREEMENT",
+        "parties": [
+          "ALPS Distributors, Inc.",
+          "S2K Financial LLC"
+        ],
+        "agreement_date": "2018-08-24",
+        "effective_date": "2018-08-24",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": "60 days",
+        "governing_law": "Colorado",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Exhibit 99(h)(3) WHOLESALE MARKETING AGREEMENT THIS AGREEMENT is entered into effective as of the 24t h day of August 2018, by and among ALPS Distributors, Inc., a Colorado corporation (the \"Distributor\") and S2K Financial LLC, a Delaware limited liability company (\"S2K\")."
+          },
+          {
+            "field": "parties",
+            "quote": "IN WITNESS WHEREOF, the parties hereto have executed this Agreement as of the date first above written. \"Distributor\" ALPS DISTRIBUTORS, INC. By: Name: Steven B. Price Its: Senior Vice President and Director of Distribution Services S2K FINANCIAL LLC By: Name: Steven Kantor Its: Chief Executive Officer"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "Exhibit 99(h)(3) WHOLESALE MARKETING AGREEMENT THIS AGREEMENT is entered into effective as of the 24t h day of August 2018, by and among ALPS Distributors, Inc., a Colorado corporation (the \"Distributor\") and S2K Financial LLC, a Delaware limited liability company (\"S2K\")."
+          },
+          {
+            "field": "effective_date",
+            "quote": "Exhibit 99(h)(3) WHOLESALE MARKETING AGREEMENT THIS AGREEMENT is entered into effective as of the 24t h day of August 2018, by and among ALPS Distributors, Inc., a Colorado corporation (the \"Distributor\") and S2K Financial LLC, a Delaware limited liability company (\"S2K\")."
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "The term of this Agreement shall commence on the Effective Date and shall end on the 60th day following a written notice from one party to the other of its decision to terminate this Agreement at the end of such 60-day period or upon termination of the applicable Distribution Agreement with respect to a Fund."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement and the application and interpretation hereof shall be governed exclusively by the laws of the State of Colorado."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "The term of this Agreement shall commence on the Effective Date and shall end on the 60th day following a written notice from one party to the other of its decision to terminate this Agreement at the end of such 60-day period or upon termination of the applicable Distribution Agreement with respect to a Fund."
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "Any and all claims, losses, cost or expenses shall be limited to actual and direct costs. In no event shall any party be responsible to the other for indirect, special or consequential damages."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "WHOLESALE MARKETING AGREEMENT",
+        "parties": "ALPS Distributors, Inc. (the “Distributor”); S2K Financial LLC (“S2K”);",
+        "agreement_date": "8/24/18",
+        "effective_date": "8/24/18",
+        "expiration_date": "perpetual",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Colorado",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C016",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "initial_term"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 15462,
+      "used_full_text": false,
+      "computed_term_end": "2020-06-18",
+      "predicted": {
+        "contract_id": "C016",
+        "document_name": "APPLICATION DEVELOPMENT AGREEMENT",
+        "parties": [
+          "InfinixSoft Global LLC",
+          "Clickstream Corporation"
+        ],
+        "agreement_date": "2020-03-20",
+        "effective_date": "2020-03-20",
+        "expiration_date": null,
+        "initial_term": "90 days",
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": null,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "This Application Development Agreement (the \"Agreement\") is entered into as of March 20, 2020, effective as of March 20, 2020 (the \"Effective Date\")"
+          },
+          {
+            "field": "parties",
+            "quote": "by and between InfinixSoft Global LLC, a Florida Limited Liability Company, with its principal office located at 360 NE 75 St Miami, Suite #127, 33138, Miami, Florida (the \"Developer\") and Clickstream Corporation with its principal office located at 1801 Century Park East Suite 1201 Los Angeles, CA 90067 (the \"Client\")"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Application Development Agreement (the \"Agreement\") is entered into as of March 20, 2020, effective as of March 20, 2020 (the \"Effective Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "This Application Development Agreement (the \"Agreement\") is entered into as of March 20, 2020, effective as of March 20, 2020 (the \"Effective Date\")"
+          },
+          {
+            "field": "initial_term",
+            "quote": "90 days warranty (bugfixing) support is included."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "Client has the unilateral right to cancel this agreement at any time within a 7-day notice period."
+          }
+        ],
+        "to_verify": [
+          "initial_term"
+        ]
+      },
+      "gold": {
+        "document_name": "APPLICATION DEVELOPMENT AGREEMENT",
+        "parties": "InfinixSoft Global LLC (\"Developer\"); Clickstream Corporation (\"Client\")",
+        "agreement_date": "3/20/20",
+        "effective_date": "3/20/20",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Florida",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C017",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "minimum_commitment"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 14146,
+      "used_full_text": false,
+      "computed_term_end": "2019-11-01",
+      "predicted": {
+        "contract_id": "C017",
+        "document_name": "CONSULTING AGREEMENT",
+        "parties": [
+          "Driven Deliveries, Inc.",
+          "TruckThat LLC"
+        ],
+        "agreement_date": "2019-05-01",
+        "effective_date": "2019-05-01",
+        "expiration_date": null,
+        "initial_term": "6 months",
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "California",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Exhibit 10.4 CONSULTING AGREEMENT This Consulting Agreement (\"Agreement\") is made and entered into as of May 1, 2019 (\"Effective Date\") by and between Driven Deliveries, Inc. (\"Company\"), a Nevada corporation, and TruckThat LLC (\"Consultant\")."
+          },
+          {
+            "field": "parties",
+            "quote": "by and between Driven Deliveries, Inc. (\"Company\"), a Nevada corporation, and TruckThat LLC (\"Consultant\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Consulting Agreement (\"Agreement\") is made and entered into as of May 1, 2019 (\"Effective Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "This Consulting Agreement (\"Agreement\") is made and entered into as of May 1, 2019 (\"Effective Date\")"
+          },
+          {
+            "field": "initial_term",
+            "quote": "The initial term of this Agreement shall be the sooner of six (6) months from the Effective Date, or replacement of this Agreement with a subsequent agreement between the Parties."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by the laws of the State of California, without regard to the conflicts of law provisions of any jurisdiction."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "Either Party may terminate this Agreement, with or without cause, upon giving the other party thirty (30) days prior written notice of such termination pursuant to Section 12.7 of this Agreement."
+          },
+          {
+            "field": "non_compete",
+            "quote": "Consultant does not presently perform or intend to perform, during the term of this Agreement, consulting or other services for, or engage in or intend to engage in an employment relationship with, companies who businesses or proposed businesses in any way involve products or services which would be competitive with the Company's products or services, or those products or services proposed or in development by the Company during the term of this Agreement."
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "IN NO EVENT SHALL COMPANY'S AGGREGATE LIABILITY ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT EXCEED THE AMOUNTS PAID BY COMPANY TO CONSULTANT UNDER THIS AGREEMENT FOR THE SERVICES, DELIVERABLES OR INVENTION GIVING RISE TO SUCH LIABILITY."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "The Company shall pay Consultant a flat fee consulting rate of $18,000 per month."
+          }
+        ],
+        "to_verify": [
+          "minimum_commitment"
+        ]
+      },
+      "gold": {
+        "document_name": "Consulting Agreement",
+        "parties": "Driven Deliveries, Inc (\"Company\"); TruckThat LLC (\"Consultant\"); Company and Consultant (singularly as a “Party” or collectively as the “Parties”)",
+        "agreement_date": "5/1/19",
+        "effective_date": "5/1/19",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "California",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "No",
+        "non_compete": "Yes",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C018",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": false,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "exclusivity"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 14409,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C018",
+        "document_name": "SPONSORSHIP AGREEMENT",
+        "parties": [
+          "drkoop.com, inc., a Delaware corporation",
+          "Vitamin Shoppe Industries, Inc., a New Jersey corporation"
+        ],
+        "agreement_date": "1999-03-11",
+        "effective_date": "1999-03-11",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "State of Delaware",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "SPONSORSHIP AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "This Sponsorship Agreement (the \"Agreement\") is entered into as of the 11th day of March, 1999 by and between drkoop.com, inc., a Delaware corporation, located at 8920 Business Park Drive, Longhorn Suite, Austin, Texas 78759 (\"drkoop.com\"), and Vitamin Shoppe Industries, Inc., a New Jersey corporation, located at 4700 Westside Avenue, North Bergen, New Jersey 07047 (\"Sponsor\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Sponsorship Agreement (the \"Agreement\") is entered into as of the 11th day of March, 1999 by and between drkoop.com, inc., a Delaware corporation, located at 8920 Business Park Drive, Longhorn Suite, Austin, Texas 78759 (\"drkoop.com\"), and Vitamin Shoppe Industries, Inc., a New Jersey corporation, located at 4700 Westside Avenue, North Bergen, New Jersey 07047 (\"Sponsor\")."
+          },
+          {
+            "field": "effective_date",
+            "quote": "The initial term (the \"Initial Term\"; and together with all extensions and renewals, the \"Term\") will begin on the date set forth above * * * (the \"Launch Date\")"
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be construed and enforced in accordance with the laws of the State of Delaware, but without giving effect to its laws or rules relating to conflicts of laws."
+          }
+        ],
+        "to_verify": [
+          "exclusivity"
+        ]
+      },
+      "gold": {
+        "document_name": "SPONSORSHIP AGREEMENT",
+        "parties": "drkoop.com, inc.\"drkoop.com\"; Vitamin Shoppe Industries, Inc. \"Sponsor\"",
+        "agreement_date": "3/11/99",
+        "effective_date": "",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Delaware",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C019",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 3,
+      "parties_total": 3,
+      "context_chars": 13304,
+      "used_full_text": false,
+      "computed_term_end": "2018-12-31",
+      "predicted": {
+        "contract_id": "C019",
+        "document_name": "Consulting and Product Development Agreement",
+        "parties": [
+          "Emerald Health Sciences Inc.",
+          "Emerald Health Nutraceuticals Inc.",
+          "Michael T. Murray, N.D."
+        ],
+        "agreement_date": "2016-09-01",
+        "effective_date": "2016-09-01",
+        "expiration_date": "2018-12-31",
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "2 years",
+        "notice_period_to_terminate_renewal": "90 days",
+        "governing_law": "Arizona",
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Consulting and Product Development Agreement"
+          },
+          {
+            "field": "parties",
+            "quote": "This Consulting and Licensing Agreement (\"Agreement\") is entered into this 1st day of September 2016 (\"Effective Date\") by and between Emerald Health Sciences Inc. (\"EHS\"), Emerald Health Nutraceuticals Inc. (\"EHN\"), and Michael T. Murray, N.D. (\"Dr. Murray\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "entered into this 1st day of September 2016 (\"Effective Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "entered into this 1st day of September 2016 (\"Effective Date\")"
+          },
+          {
+            "field": "expiration_date",
+            "quote": "(a) Dr. Murray's obligations set out herein shall be performed from the Effective Date until December 31, 2018 (the initial \"Services Term\")."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "The Services Term of this Agreement shall be automatically renewed for successive two-year terms thereafter unless written notice is given by either party to the other, indicating that party's intention not to renew the Services Term of this Agreement, at least ninety (90) days prior to the end of the initial Services Term or any renewed Services Term."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "automatically renewed for successive two-year terms thereafter"
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "at least ninety (90) days prior to the end of the initial Services Term or any renewed Services Term."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed and enforced in accordance with the laws of the State of Arizona without regard to conflict of law principles,"
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "EHS or EHN, on the one hand, and Dr. Murray, on the other, may terminate any Services Term of this Agreement by delivering 60 days written notice to the other party."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "Exclusivity. Dr. Murray shall not directly assist in the development of any product competitive to products developed by EHS or EHN."
+          },
+          {
+            "field": "non_compete",
+            "quote": "Exclusivity. Dr. Murray shall not directly assist in the development of any product competitive to products developed by EHS or EHN."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "Consulting and Product Development Agreement",
+        "parties": "Emerald Health Sciences Inc. (\"EHS\"); Emerald Health Nutraceuticals Inc. (\"EHN\"); Michael T. Murray, N.D. (\"Dr. Murray\")",
+        "agreement_date": "9/1/16",
+        "effective_date": "9/1/16",
+        "expiration_date": "12/31/18",
+        "renewal_term": "successive 2 years",
+        "notice_period_to_terminate_renewal": "90 days",
+        "governing_law": "Arizona",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C020",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": null,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "agreement_date",
+        "cap_on_liability",
+        "effective_date",
+        "governing_law",
+        "notice_period_to_terminate_renewal",
+        "perpetual",
+        "termination_for_convenience"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 11043,
+      "used_full_text": true,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C020",
+        "document_name": "SERVICES AGREEMENT",
+        "parties": [
+          "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+          "FEDERATED ADVISORY SERVICES COMPANY"
+        ],
+        "agreement_date": "2004-01-01",
+        "effective_date": "2004-01-01",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": true,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": "60 days",
+        "governing_law": "Commonwealth of Pennsylvania",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "Document Name",
+            "quote": "SERVICES AGREEMENT"
+          },
+          {
+            "field": "Parties",
+            "quote": "THIS AGREEMENT, dated and effective as of January 1, 2004 (this \"Agreement\") between FEDERATED INVESTMENT MANAGEMENT COMPANY, a Delaware statutory trust (the \"Adviser\"), and FEDERATED ADVISORY SERVICES COMPANY, a Delaware statutory trust (\"FASC\"),"
+          },
+          {
+            "field": "Agreement Date",
+            "quote": "dated and effective as of January 1, 2004 (this \"Agreement\")"
+          },
+          {
+            "field": "Effective Date",
+            "quote": "dated and effective as of January 1, 2004 (this \"Agreement\")"
+          },
+          {
+            "field": "Perpetual",
+            "quote": "the term of this Agreement shall begin on the effective date first above written and shall continue until terminated by mutual agreement of the parties hereto or by either party on not less than 60 days' written notice to the other party hereto."
+          },
+          {
+            "field": "Auto Renewal",
+            "quote": "shall continue from year to year thereafter, subject to the provisions for termination and all other terms and conditions hereof, only if such continuation shall be specifically approved at least annually by a majority of the Board, including a majority of the members of the Board who are not parties to this Agreement or interested persons of any such party (other than as members of the Board) cast in person at a meeting called for that purpose;"
+          },
+          {
+            "field": "Notice Period To Terminate Renewal",
+            "quote": "the term of this Agreement shall begin on the effective date first above written and shall continue until terminated by mutual agreement of the parties hereto or by either party on not less than 60 days' written notice to the other party hereto."
+          },
+          {
+            "field": "Governing Law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania."
+          },
+          {
+            "field": "Termination For Convenience",
+            "quote": "the term of this Agreement shall begin on the effective date first above written and shall continue until terminated by mutual agreement of the parties hereto or by either party on not less than 60 days' written notice to the other party hereto."
+          },
+          {
+            "field": "Cap On Liability",
+            "quote": "Each party agrees that the obligations of the other party pursuant to this Agreement shall be limited solely to such party and its assets, and neither party shall seek satisfaction of any such obligation from the shareholders, trustees, officers, employees or agents of the other party, or any of them."
+          }
+        ],
+        "to_verify": [
+          "agreement_date",
+          "cap_on_liability",
+          "effective_date",
+          "governing_law",
+          "notice_period_to_terminate_renewal",
+          "perpetual",
+          "termination_for_convenience"
+        ]
+      },
+      "gold": {
+        "document_name": "SERVICES AGREEMENT",
+        "parties": "FEDERATED INVESTMENT MANAGEMENT COMPANY (\"Adviser\"); FEDERATED ADVISORY SERVICES COMPANY (\"FASC\")",
+        "agreement_date": "1/1/04",
+        "effective_date": "1/1/04",
+        "expiration_date": "",
+        "renewal_term": "perpetual",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Pennsylvania",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C021",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": false,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": true,
+        "expiration_date": null,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 14384,
+      "used_full_text": true,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C021",
+        "document_name": "LIMITED POWER OF ATTORNEY",
+        "parties": [
+          "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+          "FEDERATED ADVISORY SERVICES COMPANY"
+        ],
+        "agreement_date": "2004-01-01",
+        "effective_date": "2004-01-01",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "Commonwealth of Pennsylvania",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "LIMITED POWER OF ATTORNEY"
+          },
+          {
+            "field": "parties",
+            "quote": "that FEDERATED INVESTMENT MANAGEMENT COMPANY, a statutory trust duly organized under the laws of the State of Delaware (the \"Adviser\"), does hereby nominate, constitute and appoint FEDERATED ADVISORY SERVICES COMPANY, a statutory trust duly organized under the laws of the State of Delaware (\"FASC\"), to act hereunder as the true and lawful agent and attorney-in-fact of the Adviser,"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "KNOW ALL MEN BY THESE PRESENTS, dated as of January 1, 2004, that FEDERATED INVESTMENT MANAGEMENT COMPANY"
+          },
+          {
+            "field": "effective_date",
+            "quote": "Accepted and agreed to this January 1, 2004"
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Limited Power of Attorney shall be governed and construed in accordance with the laws of the Commonwealth of Pennsylvania without reference to principles of conflicts of laws."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "the powers and authorities herein granted may be revoked or terminated by the Adviser at any time provided that no such revocation or termination shall be effective until FASC has received actual notice of such revocation or termination in writing from the Adviser."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "LIMITED POWER OF ATTORNEY",
+        "parties": "FEDERATED INVESTMENT MANAGEMENT COMPANY (\"Adviser\"); FEDERATED ADVISORY SERVICES COMPANY (\"FASC\")",
+        "agreement_date": "1/1/04",
+        "effective_date": "",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Pennsylvania",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C022",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 12540,
+      "used_full_text": false,
+      "computed_term_end": "2023-12-31",
+      "predicted": {
+        "contract_id": "C022",
+        "document_name": "SUPPLY AGREEMENT",
+        "parties": [
+          "Florida Chemical Company, LLC",
+          "Flotek Chemistry, LLC"
+        ],
+        "agreement_date": "2019-02-28",
+        "effective_date": "2019-02-28",
+        "expiration_date": "2023-12-31",
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "Delaware",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "SUPPLY AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "This Supply Agreement (the \"Agreement\") is entered into as of February 28, 2019 by and between Florida Chemical Company, LLC, a Delaware limited liability company (\"FCC\") and Flotek Chemistry, LLC, an Oklahoma limited liability company (\"Flotek\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Supply Agreement (the \"Agreement\") is entered into as of February 28, 2019 by and between Florida Chemical Company, LLC, a Delaware limited liability company (\"FCC\") and Flotek Chemistry, LLC, an Oklahoma limited liability company (\"Flotek\")."
+          },
+          {
+            "field": "effective_date",
+            "quote": "The \"Term\" shall begin on the date hereof and shall expire December 31, 2023, subject to early termination pursuant to the terms of Section 19."
+          },
+          {
+            "field": "expiration_date",
+            "quote": "The \"Term\" shall begin on the date hereof and shall expire December 31, 2023, subject to early termination pursuant to the terms of Section 19."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the state of Delaware."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "\"Minimum Quantity\" means [***] pounds of Terpene Product per Year, prorated for any partial Year included in the Term."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "SUPPLY AGREEMENT",
+        "parties": "Florida Chemical Company, LLC (\"FCC\"); Flotek Chemistry LLC (\"Flotek\")",
+        "agreement_date": "2/28/19",
+        "effective_date": "2/28/19",
+        "expiration_date": "12/31/23",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Delaware",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C023",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": false,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": false,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 1,
+      "parties_total": 2,
+      "context_chars": 13955,
+      "used_full_text": false,
+      "computed_term_end": "2019-02-16",
+      "predicted": {
+        "contract_id": "C023",
+        "document_name": "STRATEGIC ALLIANCE AGREEMENT \"EDGE-FTE\"",
+        "parties": [
+          "EDGE Communications Solutions, LLC",
+          "FTE Networks, Inc."
+        ],
+        "agreement_date": "2016-02-17",
+        "effective_date": "2016-02-17",
+        "expiration_date": "2019-02-16",
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "1 month",
+        "notice_period_to_terminate_renewal": "30 days",
+        "governing_law": "Texas",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "STRATEGIC ALLIANCE AGREEMENT   \"EDGE-FTE\""
+          },
+          {
+            "field": "parties",
+            "quote": "is entered into by and between EDGE Communications Solutions, LLC, with its principal place of business at 6505 Windcrest Drive, Suite 200, Plano, TX 75024 (hereinafter referred to as \"EDGE\"), and FTE Networks, Inc."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\")"
+          },
+          {
+            "field": "expiration_date",
+            "quote": "made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\")"
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other setting forth the effective date of such termination."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other setting forth the effective date of such termination."
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other setting forth the effective date of such termination."
+          },
+          {
+            "field": "governing_law",
+            "quote": "consent to the exclusive venue the State of Texas, Collin County, in any action arising out of or relating to this Agreement including the jurisdiction and venue in connection with Paragraph 26 : TEXAS ALTERNATIVE DISPUTE RESOLUTION ACT;"
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other setting forth the effective date of such termination."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "STRATEGIC ALLIANCE AGREEMENT",
+        "parties": "EDGE Communication Solutions, LLC (\"EDGE\"); FRE Networks, Inc. (\"FTE\", \"Subcontractor\")",
+        "agreement_date": "2/17/16",
+        "effective_date": "2/17/16",
+        "expiration_date": "2/16/19",
+        "renewal_term": "successive 1 month",
+        "notice_period_to_terminate_renewal": "30 days",
+        "governing_law": "Texas",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C024",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": false,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "auto_renewal",
+        "cap_on_liability",
+        "effective_date",
+        "minimum_commitment",
+        "non_compete"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 13403,
+      "used_full_text": false,
+      "computed_term_end": "2020-03-14",
+      "predicted": {
+        "contract_id": "C024",
+        "document_name": "Corporate Sponsorship Agreement Between American Diabetes Association and Freeze Tag, Inc.",
+        "parties": [
+          "Freeze Tag Inc.",
+          "American Diabetes Association, Inc."
+        ],
+        "agreement_date": "2018-03-22",
+        "effective_date": "2018-03-15",
+        "expiration_date": "2020-03-14",
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": null,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "Corporate Sponsorship Agreement Between American Diabetes Association and Freeze Tag, Inc."
+          },
+          {
+            "field": "parties",
+            "quote": "This Agreement (\"Agreement\") is made effective March 22, 2018, by and between Freeze Tag Inc., a Delaware Corporation (\"Company\"), with its principal place of business located at 1720 Bray Central Drive, McKinney, TX 75069 and the American Diabetes Association, Inc. (\"Association\"), an Ohio not-for profit corporation, with its principal place of business located at 2451 Crystal Drive, Suite 900, Arlington, VA 22202."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Agreement (\"Agreement\") is made effective March 22, 2018,"
+          },
+          {
+            "field": "effective_date",
+            "quote": "This Agreement shall commence on March 15, 2018 and will expire on March 14, 2020"
+          },
+          {
+            "field": "expiration_date",
+            "quote": "This Agreement shall commence on March 15, 2018 and will expire on March 14, 2020 unless terminated earlier pursuant to Section 13 of the Agreement (the \"Term\")."
+          },
+          {
+            "field": "perpetual",
+            "quote": "This Agreement shall commence on March 15, 2018 and will expire on March 14, 2020 unless terminated earlier pursuant to Section 13 of the Agreement (the \"Term\")."
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "This Agreement shall commence on March 15, 2018 and will expire on March 14, 2020 unless terminated earlier pursuant to Section 13 of the Agreement (the \"Term\")."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "ten (10) business days written notice to the other Party whenever the notifying Party in its sole discretion determines that the continuation of the Agreement will damage its reputation or good will;"
+          },
+          {
+            "field": "exclusivity",
+            "quote": "Nothing shall prohibit the Association, during the period of this Agreement, from licensing the use of substantially similar marks for substantially similar uses in working with other companies or industries."
+          },
+          {
+            "field": "non_compete",
+            "quote": "This Agreement shall be between the Parties only, and does not grant rights to any other party."
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "Each Party agrees to defend, indemnify and hold harmless the other Party, its officers, directors, employees, volunteers, subcontractors and agents, from any and all claims, losses, damages, liabilities, judgments, or settlements, including reasonable attorneys' fees, costs and other expenses incurred on account of the their respective negligent acts or omissions, and those of their directors, employees, agents, contractors and sub- contractors, in connection with this Agreement."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "The purpose of this Agreement is to benefit the Association and advance its not-for-profit mission through a National Sponsorship of Get Fit Don't Sit DayT M. Company desires to assist the Association to carry out its mission and agrees to provide the support described in this Agreement."
+          }
+        ],
+        "to_verify": [
+          "auto_renewal",
+          "cap_on_liability",
+          "effective_date",
+          "minimum_commitment",
+          "non_compete"
+        ]
+      },
+      "gold": {
+        "document_name": "Corporate Sponsorship Agreement",
+        "parties": "Freeze Tag Inc. (\"Company\"); American Diabetes Association (\"Association\")",
+        "agreement_date": "3/22/18",
+        "effective_date": "3/14/18",
+        "expiration_date": "3/14/20",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Virginia",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C025",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "agreement_date",
+        "effective_date"
+      ],
+      "parties_matched": 0,
+      "parties_total": 1,
+      "context_chars": 16100,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C025",
+        "document_name": "ESCROW AGREEMENT",
+        "parties": [
+          "HealthGate",
+          "Blackwell Science Limited"
+        ],
+        "agreement_date": "1998-03-12",
+        "effective_date": "1998-03-12",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "England and Wales",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "SCHEDULE 4\n\nESCROW AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "The Escrow Agreement shall be signed by HealthGate and Blackwell Science Limited."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "12 March 1998                                      National Computing Centre"
+          },
+          {
+            "field": "effective_date",
+            "quote": "The date of the Licence Agreement shall be the date of this agreement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of England and Wales."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "The Licensee may terminate this Agreement at any time by giving written notice to the Owner and NCC."
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "NCC's total liability in respect of all claims arising under or by virtue of this Agreement shall not (except in the case of claims for personal injury or death) exceed the sum of (pounds)500,000."
+          }
+        ],
+        "to_verify": [
+          "agreement_date",
+          "effective_date"
+        ]
+      },
+      "gold": {
+        "document_name": "ESCROW AGREEMENT",
+        "parties": "NCC ESCROW INTERNATIONAL LIMITED (\"NCC\")",
+        "agreement_date": "",
+        "effective_date": "",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "England; Wales",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C026",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "exclusivity"
+      ],
+      "parties_matched": 3,
+      "parties_total": 3,
+      "context_chars": 14203,
+      "used_full_text": false,
+      "computed_term_end": "2020-06-30",
+      "predicted": {
+        "contract_id": "C026",
+        "document_name": "INTELLECTUAL PROPERTY AGREEMENT",
+        "parties": [
+          "THE HERTZ CORPORATION",
+          "HERTZ SYSTEM, INC.",
+          "HERC RENTALS INC."
+        ],
+        "agreement_date": "2016-06-30",
+        "effective_date": "2016-06-30",
+        "expiration_date": null,
+        "initial_term": "4 years",
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "New York",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30  day of June 2016 (the \"Effective Date\") among THE HERTZ CORPORATION, a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928 (hereinafter \"THC\"); HERTZ SYSTEM, INC., a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928, United States of America (hereinafter \"HSI\") and HERC RENTALS INC., a Delaware corporation, with an address of 27500 Riverview Center Blvd., Bonita Springs, Florida 34134, United States of America (hereinafter \"HERC\") (hereinafter referred to collectively as the \"Parties\" and individually as a \"Party\")."
+          },
+          {
+            "field": "parties",
+            "quote": "among THE HERTZ CORPORATION, a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928 (hereinafter \"THC\"); HERTZ SYSTEM, INC., a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928, United States of America (hereinafter \"HSI\") and HERC RENTALS INC., a Delaware corporation, with an address of 27500 Riverview Center Blvd., Bonita Springs, Florida 34134, United States of America (hereinafter \"HERC\")"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "effective as of this 30  day of June 2016 (the \"Effective Date\")"
+          },
+          {
+            "field": "effective_date",
+            "quote": "effective as of this 30  day of June 2016 (the \"Effective Date\")"
+          },
+          {
+            "field": "initial_term",
+            "quote": "\"Interim Period\" means a period of four (4) years commencing from the Effective Date of this Agreement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement and all disputes or controversies arising out of or relating to this Agreement or the transactions contemplated hereby shall be governed by, and construed in accordance with, the internal laws of the State of New York, without regard to the laws of any other jurisdiction that might be applied because of the conflicts of laws principles of the State of New York."
+          },
+          {
+            "field": "non_compete",
+            "quote": "9. Non-Competition."
+          }
+        ],
+        "to_verify": [
+          "exclusivity"
+        ]
+      },
+      "gold": {
+        "document_name": "INTELLECTUAL PROPERTY AGREEMENT",
+        "parties": "THE HERTZ CORPORATION (\"THC\"); HERTZ SYSTEM, INC. (\"HSI\"); HERC RENTALS INC. (\"HERC\"); (hereinafter referred to collectively the \"Parties\", and individually as a \"party\"",
+        "agreement_date": "6/30/16",
+        "effective_date": "6/30/16",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "New York",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "Yes",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C027",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "termination_for_convenience"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 12590,
+      "used_full_text": false,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C027",
+        "document_name": "COOPERATION AGREEMENT",
+        "parties": [
+          "HPIL ENERGYTECH Inc.",
+          "GINARES GROUP AG"
+        ],
+        "agreement_date": "2015-01-05",
+        "effective_date": "2015-01-05",
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "Nevada (USA)",
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "COOPERATION AGREEMENT     made by and between     HPIL ENERGYTECH Inc.   and   GINARES GROUP AG     January 5, 2015"
+          },
+          {
+            "field": "parties",
+            "quote": "COOPERATION AGREEMENT     made by and between     HPIL ENERGYTECH Inc.   and   GINARES GROUP AG     January 5, 2015"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "COOPERATION AGREEMENT     made by and between     HPIL ENERGYTECH Inc.   and   GINARES GROUP AG     January 5, 2015"
+          },
+          {
+            "field": "effective_date",
+            "quote": "THIS COOPERATION AGREEMENT has been entered into as of the date first set forth above."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement and its application and interpretation will be governed exclusively by its terms and the laws of the State of Nevada (USA), and excluding any conflicts of law provisions which would require the application of any law other than Nevada."
+          },
+          {
+            "field": "termination_for_convenience",
+            "quote": "The Parties may terminate its performance of related obligations under this Agreement within thirty (30) days of receipt by the Party of written termination notice."
+          }
+        ],
+        "to_verify": [
+          "termination_for_convenience"
+        ]
+      },
+      "gold": {
+        "document_name": "COOPERATION AGREEMENT",
+        "parties": "HPIL ENERGYTECH Inc. (\"HPIL ET\"); GINARES GROUP AG (\"GINARES\"); HPIL ET and GINARES (individually as \"Party, or collectively the \"Parties\")",
+        "agreement_date": "1/5/15",
+        "effective_date": "1/5/15",
+        "expiration_date": "1/5/16",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Nevada",
+        "termination_for_convenience": "Yes",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C028",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": null,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": null,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": true,
+        "cap_on_liability": false,
+        "minimum_commitment": true
+      },
+      "to_verify": [
+        "effective_date",
+        "initial_term"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 11322,
+      "used_full_text": true,
+      "computed_term_end": null,
+      "predicted": {
+        "contract_id": "C028",
+        "document_name": "PHOTO RETOUCHING OUTSOURCING AGREEMENT",
+        "parties": [
+          "DGT Corp.",
+          "Dolphin Industries Limited"
+        ],
+        "agreement_date": "2006-06-01",
+        "effective_date": null,
+        "expiration_date": null,
+        "initial_term": null,
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "State of Nevada, USA",
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": true,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "PHOTO RETOUCHING OUTSOURCING AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "Between: DGT Corp. Suite 207 - 1130 Austin Avenue, Coquitlam, British Columbia, Canada V3K 3P5 (hereinafter referred to as \"DGT\")\n\nAnd: Dolphin Industries Limited Room 1302 Golden Gate Commercial Bldg 136 Austin Road Tsimshatsui, Hong Kong (hereinafter referred to as \"Dolphin\")"
+          },
+          {
+            "field": "agreement_date",
+            "quote": "IN WITNESS WHEREOF the parties hereto have hereunto executed this Agreement on the 1st  day of JUNE , 2006 , but effective as of the Date of Commencement."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Nevada, USA in force therein without regard to its conflict of law rules."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "Dolphin will provide photo-editing services exclusively, at DGT option, when the number of downloaded photos to be edited by Dolphin totals 50,000 in a single year;"
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "DGT's total liability, whether under the express or implied terms of this Agreement, in tort (including negligence), or at common law, for any loss or damage suffered by Dolphin, whether direct, indirect or special, or any other similar or like damage that may arise or does arise from any breaches of this Agreement by DGT and its Directors, Officers or agents, shall be limited to the amount of the cost of the products."
+          },
+          {
+            "field": "minimum_commitment",
+            "quote": "Upon successful completion of the beta testing stage, DGT will guarantee Dolphin the greater of: (1) USD5,000 for each 30 day period of photo-editing work completed for a total of 90 days (payment to be effective 30 days from the successful completion of the beta tests); or (2) a minimum of 3,300 pictures to be edited for each 30 day period for a total of 90 days at USD1.50 per finished digital photo;"
+          }
+        ],
+        "to_verify": [
+          "effective_date",
+          "initial_term"
+        ]
+      },
+      "gold": {
+        "document_name": "PHOTO RETOUCHING OUTSOURCING AGREEMENT",
+        "parties": "(DGT Corp. (\"DGT\"); Dolphin Industries Limited (\"Dolphin\")",
+        "agreement_date": "6/1/06",
+        "effective_date": "",
+        "expiration_date": "",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Nevada",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "No",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "No"
+      }
+    },
+    {
+      "contract_id": "C029",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": true,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": null,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": false,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": false,
+        "expiration_date": false,
+        "renewal_term": false,
+        "notice_period_to_terminate_renewal": null,
+        "auto_renewal": false,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false
+      },
+      "to_verify": [
+        "termination_for_convenience"
+      ],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 14443,
+      "used_full_text": false,
+      "computed_term_end": "1995-04-15",
+      "predicted": {
+        "contract_id": "C029",
+        "document_name": "EXCLUSIVE DISTRIBUTOR AGREEMENT",
+        "parties": [
+          "IMRS OPERATIONS INC. d/b/a IMRS INC.",
+          "Delteq Pte Ltd"
+        ],
+        "agreement_date": "1994-04-15",
+        "effective_date": "1994-04-15",
+        "expiration_date": null,
+        "initial_term": "1 year",
+        "perpetual": false,
+        "auto_renewal": true,
+        "renewal_term": "2 years",
+        "notice_period_to_terminate_renewal": "90 days",
+        "governing_law": "Connecticut, U.S.A.",
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": false,
+        "cap_on_liability": true,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "EXCLUSIVE DISTRIBUTOR AGREEMENT"
+          },
+          {
+            "field": "parties",
+            "quote": "EXCLUSIVE DISTRIBUTOR AGREEMENT (\"Agreement\") dated as April 15, 1994 by and between IMRS OPERATIONS INC. d/b/a IMRS INC., a Delaware corporation with its principal place of business at 777 Long Ridge Road, Stamford, Connecticut 06902, U.S.A. (hereinafter referred to as \"Developer\") and Delteq Pte Ltd, a Singapore company (and a subsidiary of Wuthelam Industries (S) Pte LTD) with its principal place of business at 215 Henderson Road, #101-03 Henderson Industrial Park, Singapore 0315 (hereinafter referred to as \"Distributor\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "dated as April 15, 1994"
+          },
+          {
+            "field": "effective_date",
+            "quote": "dated as April 15, 1994"
+          },
+          {
+            "field": "initial_term",
+            "quote": "This Agreement shall have an initial term of one (1) year from the date first above written (the \"Initial Term\")"
+          },
+          {
+            "field": "auto_renewal",
+            "quote": "and shall thereafter automatically renew for successive two (2) year periods (each a \"Renewal Term\"), unless earlier terminated in accordance with the terms of this Agreement."
+          },
+          {
+            "field": "renewal_term",
+            "quote": "shall thereafter automatically renew for successive two (2) year periods (each a \"Renewal Term\")"
+          },
+          {
+            "field": "notice_period_to_terminate_renewal",
+            "quote": "by serving written notice of such termination on the other party at least ninety (90) days prior to the end of the Initial Term or any Renewal Term as the case may be."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Connecticut, U.S.A. without regard to its conflict of taws provision."
+          },
+          {
+            "field": "exclusivity",
+            "quote": "Developer hereby grants to Distributor an exclusive, non-transferable fight and license to market and distribute the Products in the Territory."
+          },
+          {
+            "field": "cap_on_liability",
+            "quote": "DEVELOPER'S MAXIMUM LIABILITY HEREUNDER IS EXPRESSLY LIMITED TO THE LESSER OF: THE AMOUNT PAID UNDER THIS AGREEMENT BY DISTRIBUTOR TO DEVELOPER WITHIN THE SIX (6) MONTH PERIOD IMMEDIATELY PRECEDING THE CAUSE GIVING RISE TO THE CLAIM; OR FIVE HUNDRED THOUSAND DOLLARS ($5OO,000)."
+          }
+        ],
+        "to_verify": [
+          "termination_for_convenience"
+        ]
+      },
+      "gold": {
+        "document_name": "EXCLUSIVE DISTRIBUTOR AGREEMENT",
+        "parties": "IMRS OPERATIONS INC. (\"IMRS INC.\", \"Developer\"); Delteq Pte Ltd (\"Distributor\")",
+        "agreement_date": "4/15/94",
+        "effective_date": "4/15/94",
+        "expiration_date": "4/15/95",
+        "renewal_term": "successive 2 years",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Connecticut",
+        "termination_for_convenience": "No",
+        "exclusivity": "Yes",
+        "non_compete": "Yes",
+        "cap_on_liability": "Yes",
+        "minimum_commitment": "Yes"
+      }
+    },
+    {
+      "contract_id": "C030",
+      "error": null,
+      "scores": {
+        "document_name": true,
+        "parties": true,
+        "agreement_date": true,
+        "effective_date": false,
+        "expiration_date": true,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": true,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "baseline_scores": {
+        "document_name": false,
+        "parties": false,
+        "agreement_date": false,
+        "effective_date": true,
+        "expiration_date": false,
+        "renewal_term": true,
+        "notice_period_to_terminate_renewal": true,
+        "auto_renewal": true,
+        "governing_law": false,
+        "termination_for_convenience": true,
+        "exclusivity": true,
+        "non_compete": true,
+        "cap_on_liability": true,
+        "minimum_commitment": true
+      },
+      "to_verify": [],
+      "parties_matched": 2,
+      "parties_total": 2,
+      "context_chars": 10217,
+      "used_full_text": true,
+      "computed_term_end": "2021-10-13",
+      "predicted": {
+        "contract_id": "C030",
+        "document_name": "SOFTWARE MAINTENANCE AGREEMENT",
+        "parties": [
+          "Leader Act Ltd HK",
+          "EZJR, Inc."
+        ],
+        "agreement_date": "2016-10-13",
+        "effective_date": "2016-10-13",
+        "expiration_date": null,
+        "initial_term": "5 years",
+        "perpetual": false,
+        "auto_renewal": false,
+        "renewal_term": null,
+        "notice_period_to_terminate_renewal": null,
+        "governing_law": "State of Nevada",
+        "termination_for_convenience": false,
+        "exclusivity": false,
+        "non_compete": false,
+        "cap_on_liability": false,
+        "minimum_commitment": false,
+        "evidence": [
+          {
+            "field": "document_name",
+            "quote": "This Software Maintenance Agreement (the \"Agreement\") is entered into as of October 13, 2016, between Leader Act Ltd HK (\"LEADER\"), a Nevada Corporation, (hereinafter referred to as \"Leader\"), and EZJR, Inc. a Nevada corporation, (hereinafter referred to as \"EZJR\")."
+          },
+          {
+            "field": "parties",
+            "quote": "This Software Maintenance Agreement (the \"Agreement\") is entered into as of October 13, 2016, between Leader Act Ltd HK (\"LEADER\"), a Nevada Corporation, (hereinafter referred to as \"Leader\"), and EZJR, Inc. a Nevada corporation, (hereinafter referred to as \"EZJR\")."
+          },
+          {
+            "field": "agreement_date",
+            "quote": "This Software Maintenance Agreement (the \"Agreement\") is entered into as of October 13, 2016, between Leader Act Ltd HK (\"LEADER\"), a Nevada Corporation, (hereinafter referred to as \"Leader\"), and EZJR, Inc. a Nevada corporation, (hereinafter referred to as \"EZJR\")."
+          },
+          {
+            "field": "effective_date",
+            "quote": "Subject to all other terms and conditions set forth herein, as of the date of this agreement, LEADER maintain the software for an additional five years."
+          },
+          {
+            "field": "initial_term",
+            "quote": "Subject to all other terms and conditions set forth herein, as of the date of this agreement, LEADER maintain the software for an additional five years."
+          },
+          {
+            "field": "governing_law",
+            "quote": "This Agreement and any matters arising out of or related to this Agreement will be governed by the laws of the State of Nevada."
+          }
+        ],
+        "to_verify": []
+      },
+      "gold": {
+        "document_name": "SOFTWARE MAINTENANCE AGREEMENT",
+        "parties": "Leader Act Ltd (“LEADER”); EZJR, Inc. (“EZJR”);",
+        "agreement_date": "10/13/16",
+        "effective_date": "",
+        "expiration_date": "10/13/21",
+        "renewal_term": "",
+        "notice_period_to_terminate_renewal": "",
+        "governing_law": "Nevada",
+        "termination_for_convenience": "No",
+        "exclusivity": "No",
+        "non_compete": "No",
+        "cap_on_liability": "No",
+        "minimum_commitment": "No"
+      }
+    }
+  ]
+}
