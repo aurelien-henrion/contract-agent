@@ -29,7 +29,6 @@ Chroma, Pydantic 2, SQLite, Streamlit, pytest, ruff.
 - [Project structure](#project-structure)
 - [Design decisions and limitations](#design-decisions-and-limitations)
 - [Data and licence](#data-and-licence)
-- [Before publishing](#before-publishing)
 
 ## Demo
 
@@ -38,9 +37,7 @@ code, available on request, so that strangers cannot spend the LLM credits. It s
 zero when unused, so the first visit after a quiet period takes up to a minute. It runs on
 an Azure free trial and may be offline later; the screenshot below shows it.
 
-Screenshot: to be added as `docs/screenshot.png`.
-
-<!-- ![The Streamlit app: chat with the agent and the human review card](docs/screenshot.png) -->
+![The Streamlit app: the agent extracted contract C005 and waits for a human decision before saving it](docs/screenshot.png)
 
 The app has two tabs:
 
@@ -637,9 +634,3 @@ Citation:
 
 > Hendrycks, D., Burns, C., Chen, A., & Ball, S. (2021). *CUAD: An Expert-Annotated NLP Dataset
 > for Legal Contract Review*. NeurIPS Datasets and Benchmarks.
-
-## Before publishing
-
-Still to do once the demo is deployed:
-
-- [ ] The screenshot `docs/screenshot.png`, then uncomment the image line in [Demo](#demo).
