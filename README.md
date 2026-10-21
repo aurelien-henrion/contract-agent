@@ -33,7 +33,10 @@ Chroma, Pydantic 2, SQLite, Streamlit, pytest, ruff.
 
 ## Demo
 
-Live demo: `<add the Azure URL here>`
+Live demo: <https://contract-agent.ambitioussea-abb1d0e5.swedencentral.azurecontainerapps.io> (Azure Container Apps, Sweden Central). The demo asks for an access
+code, available on request, so that strangers cannot spend the LLM credits. It scales to
+zero when unused, so the first visit after a quiet period takes up to a minute. It runs on
+an Azure free trial and may be offline later; the screenshot below shows it.
 
 Screenshot: to be added as `docs/screenshot.png`.
 
@@ -639,6 +642,4 @@ Citation:
 
 Still to do once the demo is deployed:
 
-- [ ] `Live demo: <add the Azure URL here>` in the [Demo](#demo) section, with the URL that
-      `deploy_azure.ps1` prints.
 - [ ] The screenshot `docs/screenshot.png`, then uncomment the image line in [Demo](#demo).
