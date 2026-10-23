@@ -326,7 +326,9 @@ says a clause is absent.
 
 - Party recall (gold parties found): 95%.
 - `to_verify` flags 8% of the scored values. Accuracy is **91% on values not flagged** and 62%
-  on flagged values: the flags point a reviewer to the doubtful values.
+  on flagged values: the flags concentrate the errors, but they catch only 13 of the 46 wrong
+  values (a missed clause, "no" instead of "yes", cannot be caught by the quote check), so a
+  reviewer starts with the flagged fields but still reads everything.
 - 30 LLM calls, 115,769 input + 105,581 output tokens, **0.24 USD** for the 30 contracts.
   Average context 13,827 characters; 23% of these contracts were sent in full.
 - Weak spots: effective date (CUAD conventions differ, see the limitations), the expiration date
