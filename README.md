@@ -12,8 +12,7 @@ against the CUAD expert labels, a Streamlit UI, a Dockerfile and a deployment sc
 Container Apps. The LLM is Azure OpenAI or Anthropic Claude, chosen by one setting; the
 configured model is a `gpt-5-mini` deployment on Azure OpenAI.
 
-This is a public, from-scratch re-implementation of patterns the author used on an industrial
-contract-management project. It contains no code or data from that project.
+This is a personal project, built entirely on public data.
 
 Not legal advice.
 
