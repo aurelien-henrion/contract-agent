@@ -31,10 +31,9 @@ Chroma, Pydantic 2, SQLite, Streamlit, pytest, ruff.
 
 ## Demo
 
-Live demo: <https://contract-agent.ambitioussea-abb1d0e5.swedencentral.azurecontainerapps.io> (Azure Container Apps, Sweden Central). The demo asks for an access
-code, available on request, so that strangers cannot spend the LLM credits. It scales to
-zero when unused, so the first visit after a quiet period takes up to a minute. It runs on
-an Azure free trial and may be offline later; the screenshot below shows it.
+The demo ran on Azure Container Apps (Sweden Central), on an Azure free trial. It is offline
+now; the screenshot below shows it. To try the app, run it locally (see [Quickstart](#quickstart))
+or deploy your own copy with [deploy/README.md](deploy/README.md).
 
 ![The Streamlit app: the agent extracted contract C005 and waits for a human decision before saving it](docs/screenshot.png)
 
@@ -465,7 +464,7 @@ the app then shows a setup message in the Assistant tab, and the Registry tab st
 
 ## Deployment
 
-The demo runs on **Azure Container Apps**. Everything is in [deploy/README.md](deploy/README.md)
+The demo ran on **Azure Container Apps**. Everything is in [deploy/README.md](deploy/README.md)
 (prerequisites, step by step, settings, cost, logs, update, troubleshooting). The path used for
 this project:
 
